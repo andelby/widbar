@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andelby/widbar/releases"><img src="https://img.shields.io/github/v/release/andelby/widbar?filter=widbar-v*&display_name=release&label=latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/andelby/widbar/releases"><img src="https://img.shields.io/github/v/release/andelby/widbar?filter=WidBar%20*&display_name=release&label=latest%20release" alt="Latest release"></a>
   <a href="#install"><img src="https://img.shields.io/badge/winget-9PKLDNM83TP9-0078D4" alt="winget id"></a>
   <a href="https://www.nuget.org/packages/WidBar.SDK"><img src="https://img.shields.io/nuget/v/WidBar.SDK?label=WidBar.SDK" alt="WidBar.SDK on NuGet"></a>
   <a href="https://github.com/andelby/widbar/issues"><img src="https://img.shields.io/github/issues/andelby/widbar" alt="Open issues"></a>
@@ -52,6 +52,7 @@ WidBar puts widgets in the empty space of your taskbar, right next to your apps.
 | Shelf | Keep files, folders and clipboard items within reach. | [9P18QNL4TC4G](https://apps.microsoft.com/detail/9P18QNL4TC4G) |
 | MultiTool | Virtual desktops, quick toggles, window snapping and power mode. | [9PPRS4PD8PBT](https://apps.microsoft.com/detail/9PPRS4PD8PBT) |
 | Sports Scores | Live scores, fixtures and standings for the leagues and teams you follow. | [9NWD40N6JXQN](https://apps.microsoft.com/detail/9NWD40N6JXQN) |
+| Device Battery Control | Battery levels of your wireless mice, keyboards, headphones and controllers. | [9N56NC1FGRQZ](https://apps.microsoft.com/detail/9N56NC1FGRQZ) |
 
 ## Install
 

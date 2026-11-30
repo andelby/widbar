@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T22:30:00Z",
+  "updatedAt": "2026-11-30T22:30:00Z",
   "categories": [
     {
       "id": "system",
@@ -899,6 +899,89 @@
           "name": "Sports Scores",
           "summary": "你關注的聯賽與球隊的即時比分、賽程與積分榜。",
           "description": "直接從 Windows 工作列關注足球、籃球、網球、賽車等賽事，你的球隊優先顯示，進球即時提醒，每個聯賽的比賽與積分榜一鍵即可查看。"
+        }
+      }
+    },
+    {
+      "id": "device-battery-control",
+      "pluginId": "com.widbar.devicebatterycontrol",
+      "name": "Device Battery Control",
+      "summary": "Battery levels of your wireless mice, keyboards, headphones and controllers on the taskbar.",
+      "description": "Check the battery of your Bluetooth and wireless devices from the Windows taskbar, with a history chart for each device and the names, icons and order you choose.",
+      "publisher": "Andrea Del Bello",
+      "category": "system",
+      "storeProductId": "9N56NC1FGRQZ",
+      "iconUrl": "https://andelby.github.io/widbar/assets/device-battery-control.png",
+      "localizations": {
+        "it-IT": {
+          "name": "Device Battery Control",
+          "summary": "Il livello della batteria di mouse, tastiere, cuffie e controller wireless sulla taskbar.",
+          "description": "Controlla la batteria dei tuoi dispositivi Bluetooth e wireless dalla taskbar di Windows, con il grafico della cronologia di ogni dispositivo e i nomi, le icone e l'ordine che scegli tu."
+        },
+        "de-DE": {
+          "name": "Device Battery Control",
+          "summary": "Akkustand deiner kabellosen Mäuse, Tastaturen, Kopfhörer und Controller in der Taskleiste.",
+          "description": "Behalte den Akku deiner Bluetooth- und Funkgeräte in der Windows-Taskleiste im Blick, mit einem Verlaufsdiagramm für jedes Gerät und den Namen, Symbolen und der Reihenfolge, die du wählst."
+        },
+        "es-ES": {
+          "name": "Device Battery Control",
+          "summary": "El nivel de batería de tus ratones, teclados, auriculares y mandos inalámbricos en la barra de tareas.",
+          "description": "Consulta la batería de tus dispositivos Bluetooth e inalámbricos desde la barra de tareas de Windows, con un gráfico del historial de cada dispositivo y los nombres, iconos y el orden que elijas."
+        },
+        "fr-FR": {
+          "name": "Device Battery Control",
+          "summary": "Le niveau de batterie de vos souris, claviers, casques et manettes sans fil dans la barre des tâches.",
+          "description": "Surveillez la batterie de vos appareils Bluetooth et sans fil depuis la barre des tâches Windows, avec un graphique de l'historique de chaque appareil et les noms, icônes et l'ordre de votre choix."
+        },
+        "ja-JP": {
+          "name": "Device Battery Control",
+          "summary": "ワイヤレスのマウス、キーボード、ヘッドホン、コントローラーのバッテリー残量をタスクバーに表示します。",
+          "description": "Bluetooth やワイヤレス機器のバッテリーを Windows のタスクバーから確認できます。機器ごとの履歴グラフを表示し、名前、アイコン、並び順も自由に設定できます。"
+        },
+        "ko-KR": {
+          "name": "Device Battery Control",
+          "summary": "무선 마우스, 키보드, 헤드폰, 컨트롤러의 배터리 잔량을 작업 표시줄에 표시합니다.",
+          "description": "Windows 작업 표시줄에서 Bluetooth 및 무선 기기의 배터리를 확인하세요. 기기마다 기록 그래프를 볼 수 있고, 이름, 아이콘, 순서를 원하는 대로 정할 수 있습니다."
+        },
+        "nl-NL": {
+          "name": "Device Battery Control",
+          "summary": "Het batterijniveau van je draadloze muizen, toetsenborden, koptelefoons en controllers op de taakbalk.",
+          "description": "Bekijk de batterij van je Bluetooth- en draadloze apparaten vanaf de Windows-taakbalk, met een geschiedenisgrafiek per apparaat en de namen, pictogrammen en volgorde die je zelf kiest."
+        },
+        "pl-PL": {
+          "name": "Device Battery Control",
+          "summary": "Poziom baterii bezprzewodowych myszy, klawiatur, słuchawek i kontrolerów na pasku zadań.",
+          "description": "Sprawdzaj baterię urządzeń Bluetooth i bezprzewodowych z paska zadań Windows, z wykresem historii dla każdego urządzenia oraz wybranymi przez Ciebie nazwami, ikonami i kolejnością."
+        },
+        "pt-BR": {
+          "name": "Device Battery Control",
+          "summary": "O nível de bateria dos seus mouses, teclados, fones de ouvido e controles sem fio na barra de tarefas.",
+          "description": "Acompanhe a bateria dos seus dispositivos Bluetooth e sem fio pela barra de tarefas do Windows, com um gráfico do histórico de cada dispositivo e os nomes, ícones e a ordem que você escolher."
+        },
+        "pt-PT": {
+          "name": "Device Battery Control",
+          "summary": "O nível de bateria dos seus ratos, teclados, auscultadores e comandos sem fios na barra de tarefas.",
+          "description": "Acompanhe a bateria dos seus dispositivos Bluetooth e sem fios a partir da barra de tarefas do Windows, com um gráfico do histórico de cada dispositivo e os nomes, ícones e a ordem que escolher."
+        },
+        "ru-RU": {
+          "name": "Device Battery Control",
+          "summary": "Заряд беспроводных мышей, клавиатур, наушников и контроллеров на панели задач.",
+          "description": "Следите за зарядом Bluetooth- и беспроводных устройств прямо с панели задач Windows: график истории для каждого устройства, а также названия, значки и порядок, которые вы выберете."
+        },
+        "uk-UA": {
+          "name": "Device Battery Control",
+          "summary": "Заряд бездротових мишей, клавіатур, навушників і контролерів на панелі завдань.",
+          "description": "Стежте за зарядом Bluetooth- і бездротових пристроїв просто з панелі завдань Windows: графік історії для кожного пристрою, а також назви, значки й порядок, які ви оберете."
+        },
+        "zh-CN": {
+          "name": "Device Battery Control",
+          "summary": "在任务栏上显示无线鼠标、键盘、耳机和手柄的电量。",
+          "description": "直接从 Windows 任务栏查看蓝牙和无线设备的电量，每台设备都有历史图表，名称、图标和顺序都由你决定。"
+        },
+        "zh-TW": {
+          "name": "Device Battery Control",
+          "summary": "在工作列上顯示無線滑鼠、鍵盤、耳機和控制器的電量。",
+          "description": "直接從 Windows 工作列查看藍牙和無線裝置的電量，每台裝置都有歷史圖表，名稱、圖示和順序都由你決定。"
         }
       }
     }
