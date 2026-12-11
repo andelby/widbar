@@ -994,14 +994,7 @@
       "publisher": "ekinoks",
       "category": "information",
       "storeProductId": "9NFQV9LL7GX1",
-      "iconUrl": "https://ekinokss.github.io/WhatBar/assets/whatbar-256.png",
-      "localizations": {
-        "tr-TR": {
-          "name": "WhatBar",
-          "summary": "Ayrı olarak kurulan ZapFast uyumluluk arka ucu üzerinden okunmamış WhatsApp sohbetlerini Windows görev çubuğunda gösterir.",
-          "description": "WhatBar, ayrı olarak kurulan ZapFast uyumluluk arka ucu üzerinden okunmamış WhatsApp sohbetlerini gösteren bir WidBar widget'ıdır. Yönlendirmeli kurulum, okunmamış sayıları, sohbet önizlemeleri, sessize alınmış, arşivlenmiş ve kilitli sohbet filtreleri, sabitlenmiş sohbetler ve aranabilir bir beyaz liste içerir. WhatBar bir WhatsApp istemcisi değildir; WhatsApp oturumunun tek sahibi ZapFast'tır ve okundu işlemleri açık onay gerektirir. Hesap gerektirmeyen bir demo arayüzü de vardır. WhatBar resmî olmayan bir entegrasyondur; WhatsApp, Meta, ZapFast veya WidBar ile bağlantılı değildir. Canlı veri için WidBar ve ayrı ZapFast uyumluluk arka ucu gerekir."
-        }
-      }
+      "iconUrl": "https://ekinokss.github.io/WhatBar/assets/whatbar-256.png"
     }
   ]
 }
