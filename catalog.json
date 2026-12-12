@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:30:00Z",
+  "updatedAt": "2026-12-11T04:24:59Z",
   "categories": [
     {
       "id": "system",
@@ -984,6 +984,17 @@
           "description": "直接從 Windows 工作列查看藍牙和無線裝置的電量，每台裝置都有歷史圖表，名稱、圖示和順序都由你決定。"
         }
       }
+    },
+    {
+      "id": "whatbar",
+      "pluginId": "com.ekin.whatbar",
+      "name": "WhatBar",
+      "summary": "Unread WhatsApp conversations from the separately installed ZapFast backend, on your Windows taskbar.",
+      "description": "WhatBar is a WidBar widget that shows unread WhatsApp conversations from the separately installed compatible ZapFast backend. It includes guided onboarding, unread counts, conversation previews, muted, archived and locked-chat filtering, pinned chats and a searchable whitelist. WhatBar is not a WhatsApp client: ZapFast remains the only WhatsApp session owner, and read-state actions are explicit and confirmed. A built-in demo shows the interface without an account. WhatBar is an unofficial integration and is not affiliated with, endorsed by or supported by WhatsApp, Meta, ZapFast or WidBar. WidBar and the separate ZapFast compatibility backend are required for live data.",
+      "publisher": "ekinoks",
+      "category": "information",
+      "storeProductId": "9NFQV9LL7GX1",
+      "iconUrl": "https://andelby.github.io/widbar/assets/whatbar.png"
     }
   ]
 }
