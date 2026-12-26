@@ -1,0 +1,170 @@
+[
+ {
+  "version": "1.4.0.0",
+  "date": "2026-12-26",
+  "title": "Widgets on the desktop",
+  "text": "Drag them where you like. They stay behind your windows, and Win + Shift + G brings them to the front.",
+  "more": [
+   "On the widget board you can now move tiles freely and make them the size you want.",
+   "Your widgets can open apps and control devices at home.",
+   "Widgets show up reliably at every start and make room for the apps you open."
+  ]
+ },
+ {
+  "version": "1.3.13.0",
+  "date": "2026-12-22",
+  "title": "A fix for Your widgets",
+  "text": "Some widgets made with ChatGPT or Claude showed an error message. They work again, with nothing for you to do."
+ },
+ {
+  "version": "1.3.12.0",
+  "date": "2026-12-21",
+  "title": "Your widgets",
+  "text": "Ask ChatGPT or Claude for the widget you want, in your own words, and put it on your taskbar.",
+  "more": [
+   "To change a widget, just ask again. WidBar keeps its earlier versions, so you can always go back."
+  ]
+ },
+ {
+  "version": "1.3.9.0",
+  "date": "2026-12-13",
+  "title": "Awake after sleep",
+  "text": "Widgets no longer stop working after the PC wakes up from sleep.",
+  "more": [
+   "Open on hover: choose the delay before a widget's window opens, and close it when the pointer leaves. (#8)"
+  ]
+ },
+ {
+  "version": "1.3.8.0",
+  "date": "2026-11-30",
+  "title": "Widgets next to the clock",
+  "text": "Widgets can live in the notification area, as icons that open with a click. (#31)",
+  "more": [
+   "Less empty space between the widgets on the taskbar. (#34)",
+   "WidBar uses even less memory."
+  ]
+ },
+ {
+  "version": "1.3.7.0",
+  "date": "2026-11-22",
+  "title": "Updates in one place",
+  "text": "Update your widgets from WidBar: the Widgets page shows which ones have an update. If you like, widget updates install by themselves. (#23)",
+  "more": [
+   "Updated widgets use the disk far less when nothing is going on. (#25)"
+  ]
+ },
+ {
+  "version": "1.3.5.0",
+  "date": "2026-11-15",
+  "title": "Much less memory",
+  "text": "WidBar uses much less memory, with or without widgets on the taskbar.",
+  "more": [
+   "Widgets make room when Start or Search move, and come back after."
+  ]
+ },
+ {
+  "version": "1.3.1.0",
+  "date": "2026-11-01",
+  "title": "The widget board",
+  "text": "All your widgets in full screen, from a button on the taskbar or a keyboard shortcut. Widgets have tiles of their own for the board, such as today's weather or your next events.",
+  "more": [
+   "Install widgets from the Showcase without leaving WidBar.",
+   "The WidBar icon comes back after Explorer restarts or the PC wakes up. (#11)",
+   "A widget's window no longer opens over full screen apps and videos. (#12)"
+  ]
+ },
+ {
+  "version": "1.2.11.0",
+  "date": "2026-10-26",
+  "title": "Everything in its place",
+  "text": "A widget added to a Smart Stack takes the stack's width right away."
+ },
+ {
+  "version": "1.2.10.0",
+  "date": "2026-10-24",
+  "title": "A cleaner Layout page",
+  "text": "The Layout page shows more widgets at once, with bigger icons.",
+  "more": [
+   "The space to the left of centered apps can hold widgets again. (#9)",
+   "A Smart Stack no longer flashes white in the light theme. (#6)"
+  ]
+ },
+ {
+  "version": "1.2.8.0",
+  "date": "2026-10-13",
+  "title": "Saved layouts",
+  "text": "WidBar remembers a layout for each set of monitors and brings it back by itself. Save your layouts with a name and switch between them with a click. (#2)",
+  "more": [
+   "The widgets' windows now slide out of the taskbar, like those of Windows."
+  ]
+ },
+ {
+  "version": "1.1.8.0",
+  "date": "2026-09-29",
+  "title": "Open on hover",
+  "text": "Rest the pointer on a widget and its window opens.",
+  "more": [
+   "Choose the material of the widgets' windows and how far they stay from the edge of the screen."
+  ]
+ },
+ {
+  "version": "1.0.52.0",
+  "date": "2026-08-22",
+  "title": "A new look",
+  "text": "WidBar's pages are redesigned, with smoother animations.",
+  "more": [
+   "Press Add on a widget and WidBar finds the spot on the taskbar for you."
+  ]
+ },
+ {
+  "version": "1.0.47.0",
+  "date": "2026-08-07",
+  "title": "Right on the taskbar",
+  "text": "Press and hold a widget on the taskbar to drag it somewhere else.",
+  "more": [
+   "WidBar can start in the background, without opening its window."
+  ]
+ },
+ {
+  "version": "1.0.36.0",
+  "date": "2026-07-14",
+  "title": "Smart Stack",
+  "text": "Several widgets in one place: turn them with the mouse wheel, or let them take turns."
+ },
+ {
+  "version": "1.0.33.0",
+  "date": "2026-07-09",
+  "title": "Room for your apps",
+  "text": "Adaptive visibility: widgets step aside while your open apps need the room, and come back after.",
+  "more": [
+   "Drag a widget from one monitor to another on the Layout page."
+  ]
+ },
+ {
+  "version": "1.0.26.0",
+  "date": "2026-06-28",
+  "title": "Live on the taskbar",
+  "text": "Widgets on the taskbar are now live: they move and react right there.",
+  "more": [
+   "Drag a file over a widget and its window opens, ready for the drop."
+  ]
+ },
+ {
+  "version": "1.0.6.0",
+  "date": "2026-06-21",
+  "title": "The Showcase",
+  "text": "New Showcase page: find more widgets on the Microsoft Store."
+ },
+ {
+  "version": "1.0.4.0",
+  "date": "2026-06-19",
+  "title": "In your language",
+  "text": "WidBar speaks 15 languages. A short tour shows you around at the first start."
+ },
+ {
+  "version": "1.0.0.0",
+  "date": "2026-06-12",
+  "title": "WidBar is here",
+  "text": "Widgets on the Windows taskbar. A click on one opens its window. Add and order them on the Layout page, with a preview of your taskbar."
+ }
+]
