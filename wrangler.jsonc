@@ -3,6 +3,13 @@
   // Every push to main goes online; any other branch gets a trial address of its own.
   "name": "widbar",
   "compatibility_date": "2026-12-01",
+  // In front of the old server, whose DNS records stay as they are: without these two lines it answers again.
+  "routes": [
+    { "pattern": "widbar.app/*", "zone_name": "widbar.app" },
+    { "pattern": "www.widbar.app/*", "zone_name": "widbar.app" }
+  ],
+  "workers_dev": false,
+  "preview_urls": true,
   "assets": {
     "directory": "./",
     "html_handling": "auto-trailing-slash",
