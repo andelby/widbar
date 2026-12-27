@@ -37,7 +37,7 @@ const pictures = {
   "tile-tools": [360, 220],
   "tile-shelf": [360, 280],
   "tile-battery": [360, 180],
-  "board": [973, 697],
+  "board": [1120, 630],
   "strip-media-bars": [352, 48, 1],
   "strip-media-wave": [352, 48, 1],
   "strip-media-dots": [352, 48, 1],
@@ -46,12 +46,28 @@ const pictures = {
   "strip-media-orbit": [352, 48, 1],
   "strip-media-particles": [352, 48, 1],
   "strip-media-aurora": [352, 48, 1],
-  "asked-expenses-0-flyout": [360, 518],
-  "asked-expenses-1-taskbar": [84, 48],
-  "asked-habits-0-flyout": [380, 518],
-  "asked-habits-1-taskbar": [122, 48],
-  "asked-tasks-0-flyout": [360, 375],
-  "asked-tasks-1-taskbar": [210, 48],
-  "asked-water-0-flyout": [360, 456],
-  "asked-water-1-taskbar": [110, 48]
+  "asked-coach-0-flyout": [400, 678],
+  "asked-coach-1-taskbar": [178, 48],
+  "asked-expenses-0-flyout": [400, 667],
+  "asked-expenses-1-taskbar": [90, 48],
+  "asked-today-0-flyout": [400, 719],
+  "asked-today-1-taskbar": [144, 48]
 };
+// These have an AVIF too, which weighs less. The WebP is for browsers without it.
+const light = /^(window-(weather|media|calendar|system|stocks|news|tools|shelf|sports)|board)$/;
+// Small copies of these icons are in assets/site. A new icon, or a new version of one, is shown as it is.
+const smallIcons = [
+  "calendar.png?v=2",
+  "claude-usage.png?v=1",
+  "device-battery-control.png",
+  "media-now-playing.png?v=2",
+  "multitool.png?v=2",
+  "news.png?v=2",
+  "pomodoro-focus.png?v=2",
+  "shelf.png?v=2",
+  "sports-scores.png",
+  "stock-watcher.png?v=2",
+  "system-metrics.png?v=2",
+  "weather.png?v=2",
+  "whatbar.png"
+];

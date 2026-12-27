@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080a10">
+  <title>WidBar: Windows 11 のタスクバーにライブ ウィジェット</title>
+  <meta name="description" content="WidBar は、Windows 11 のタスクバーとデスクトップにライブ ウィジェットを置ける無料アプリです。天気、カレンダー、音楽、PC の状態、株価、メモなどを表示します。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://widbar.app/ja/">
+  <meta property="og:title" content="WidBar: Windows 11 のタスクバーにライブ ウィジェット">
+  <meta property="og:description" content="Windows 11 用の無料アプリです。天気、音楽、次の会議、株価、PC の状態がタスクバーに並び、クリックで開きます。">
+  <meta property="og:image" content="https://widbar.app/assets/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WidBar のウィジェットが並ぶ Windows 11 のタスクバーと、その上に開いた天気のウィジェット">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://widbar.app/ja/">
+  <link rel="alternate" hreflang="en" href="https://widbar.app/">
+  <link rel="alternate" hreflang="de" href="https://widbar.app/de/">
+  <link rel="alternate" hreflang="es" href="https://widbar.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://widbar.app/fr/">
+  <link rel="alternate" hreflang="it" href="https://widbar.app/it/">
+  <link rel="alternate" hreflang="nl" href="https://widbar.app/nl/">
+  <link rel="alternate" hreflang="pl" href="https://widbar.app/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://widbar.app/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://widbar.app/pt-pt/">
+  <link rel="alternate" hreflang="ru" href="https://widbar.app/ru/">
+  <link rel="alternate" hreflang="uk" href="https://widbar.app/uk/">
+  <link rel="alternate" hreflang="ja" href="https://widbar.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://widbar.app/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://widbar.app/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://widbar.app/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://widbar.app/">
+  <link rel="icon" href="../assets/site/widbar-96.png">
+  <script src="../theme.js?v=3"></script>
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip" href="#features">本文へ移動</a>
+
+  <svg hidden>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.6" cy="8.6" r="5.1"/><path d="m12.4 12.4 4.1 4.1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M4.5 15.5l1.1-1.1M14.4 5.6l1.1-1.1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><path d="M15.9 12.6A6.6 6.6 0 0 1 7.6 4.2a6.6 6.6 0 1 0 8.3 8.4Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 20 20"><path d="M2.8 8.2a10.4 10.4 0 0 1 14.4 0M5.3 11a6.8 6.8 0 0 1 9.4 0M7.8 13.7a3.2 3.2 0 0 1 4.4 0"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 20 20"><path d="M3.5 8v4h2.8l3.6 3V5L6.3 8H3.5ZM12.6 7.6a3.4 3.4 0 0 1 0 4.8M14.8 5.6a6.2 6.2 0 0 1 0 8.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2.1 2 3.2 4.4 3.2 7.2s-1.1 5.2-3.2 7.2c-2.1-2-3.2-4.4-3.2-7.2S7.9 4.8 10 2.8Z"/></symbol>
+  </svg>
+
+  <header class="head">
+    <a class="brand" href="#top"><img src="../assets/site/widbar-96.png" width="30" height="30" alt="">WidBar</a>
+    <nav aria-label="メイン メニュー">
+      <a href="#features">機能</a>
+      <a href="#desktop">デスクトップ</a>
+      <a href="#widgets">ウィジェット</a>
+      <a href="#ask">自分で作る</a>
+      <a href="#developers">開発者向け</a>
+      <a href="#new">新機能</a>
+    </nav>
+    <div class="head-end">
+      <button type="button" class="round" popovertarget="langs" aria-label="言語"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></button>
+      <nav class="langs" id="langs" popover aria-label="言語"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a><a href="../pl/" lang="pl" hreflang="pl">Polski</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../uk/" lang="uk" hreflang="uk">Українська</a><a href="../ja/" lang="ja" aria-current="page" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
+      <button type="button" class="round" id="theme" aria-label="ライトとダークを切り替える"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="button button-small" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">無料で入手</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero scene" id="top" aria-labelledby="title">
+      <div class="hero-words">
+        <h1 id="title">Windows&nbsp;11 のタスクバーにライブ ウィジェットを。</h1>
+        <p class="lead">天気、音楽、次の会議、PC の状態を、タスクバーの空いた場所に表示します。クリックするとウィンドウが開きます。</p>
+        <div class="actions">
+          <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store で入手</a>
+          <button class="quiet" type="button" id="send" hidden>リンクを自分の PC に送る</button>
+        </div>
+        <p class="fine">無料、Windows 11 用。Microsoft Store での評価は 5 点中 4.8。</p>
+      </div>
+      <div class="open-window" id="window"></div>
+      <div class="bar" id="bar">
+        <div class="bar-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i class="on"><img src="../assets/site/app-explorer.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" alt=""></i></div>
+        <div class="bar-widgets" id="bar-widgets" role="group" aria-label="WidBar のウィジェットが並ぶタスクバー。それぞれのウィンドウが開きます。"></div>
+        <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+      </div>
+    </section>
+
+    <section class="said" aria-label="WidBar の評判">
+      <p><strong>5 点中 4.8</strong><span>Microsoft Store の評価 341 件</span></p>
+      <p><strong>「タスクバーの空きスペースを埋める新しいアプリ」</strong><span><a href="https://www.windowscentral.com/software-apps/this-free-app-puts-microsoft-to-shame-by-bringing-widgets-to-the-windows-11-taskbar">Windows Central</a></span></p>
+      <p><strong>無料</strong><span>アプリも、WidBar のウィジェットもすべて</span></p>
+    </section>
+
+    <section class="part" id="features">
+      <div class="words">
+        <h2>使っていない場所のために。</h2>
+        <p>タスクバーには、アプリと時計の間に空きがあります。WidBar はその広さを測り、ウィジェットをその中に収めます。</p>
+      </div>
+      <div class="grid">
+        <article class="cell wide styles-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><img id="style-strip" data-pic="strip-media-bars" alt="タスクバーの Media ウィジェット: ジャケット、曲名、音に合わせて動くグラフ"></div></div>
+          <h3>ウィジェットごとに選べる見た目。</h3>
+          <p>表示する内容、幅、描き方を選べます。Media ウィジェットだけでも、音の描き方は 8 種類あります。</p>
+          <div class="chips" id="styles" role="group" aria-label="Media ウィジェットの音の描き方"></div>
+        </article>
+        <article class="cell stack-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><div class="stack" id="stack" tabindex="0" role="group" aria-label="1 か所に 4 つのウィジェット。上下の矢印キーで切り替えられます。"></div></div></div>
+          <h3>1 か所にいくつでも。</h3>
+          <p>重ねておくと順番に切り替わります。マウス ホイールでも切り替えられます。ここでも試せます。</p>
+          <div class="chips"><button type="button" id="stack-next">次のウィジェット</button></div>
+        </article>
+        <article class="cell full" id="board">
+          <div class="scene board-screen"><div class="glass"><img data-pic="board" alt="全画面のボードに並ぶ本物のウィジェット: 今週の天気、試合、時計、次の会議、音楽、クイック ツール、PC の状態、株価、マウスのバッテリー、ニュース、集中した時間、クリップボード"></div></div>
+          <h3>すべてを 1 つの画面に。</h3>
+          <p><span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd></span> を押すと、ボードが画面いっぱいに開き、ウィジェットが並びます。もう一度押すと閉じます。</p>
+        </article>
+        <article class="cell wide room-cell">
+          <div class="scene cell-scene"><div class="mini-bar" id="room"><div class="room-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i></div><div class="room-widgets"><img data-pic="strip-sports" alt=""><img data-pic="strip-weather" alt=""></div></div></div>
+          <h3>アプリが優先です。</h3>
+          <p>アプリを増やすと、ウィジェットは場所を空けます。閉じると戻ってきます。</p>
+          <div class="chips"><button type="button" id="room-open">アプリを開く</button><button type="button" id="room-close">すべて閉じる</button></div>
+        </article>
+        <article class="cell theme-cell">
+          <div class="scene cell-scene"><div class="halves"><img class="half-light" src="../assets/site/tile-focus-light.webp" width="360" height="240" loading="lazy" alt=""><img class="half-dark" src="../assets/site/tile-focus-dark.webp" width="360" height="240" loading="lazy" alt="Pomodoro Focus ウィジェット。半分はライト、半分はダークのテーマ"></div></div>
+          <h3>Windows に合わせてライトもダークも。</h3>
+          <p>ウィジェットは使っているテーマに合わせて変わります。途中で変えても大丈夫です。</p>
+          <div class="chips"><button type="button" id="theme-too">このページで試す</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="part" id="desktop">
+      <div class="desk scene" id="desk" data-look="acrylic">
+        <div class="desk-words">
+          <h2>デスクトップにも。</h2>
+          <p>ウィジェットを好きな場所にドラッグして、好きな大きさにできます。ここで試せます。別のウィジェットの上に落とすと、場所が入れ替わります。</p>
+          <fieldset class="looks">
+            <legend>背景</legend>
+            <label><input type="radio" name="look" value="acrylic" checked><span>アクリル</span></label>
+            <label><input type="radio" name="look" value="transparent"><span>透明</span></label>
+            <label><input type="radio" name="look" value="solid"><span>単色</span></label>
+          </fieldset>
+        </div>
+        <ul class="desk-icons" aria-hidden="true"><li><img src="../assets/site/app-bin.webp" width="48" height="48" loading="lazy" alt="">ごみ箱</li><li><img src="../assets/site/app-pc.webp" width="48" height="48" loading="lazy" alt="">PC</li><li><img src="../assets/site/app-edge.webp" width="48" height="48" loading="lazy" alt="">Microsoft Edge</li><li><img src="../assets/site/app-folder.webp" width="48" height="48" loading="lazy" alt="">旅行</li><li><img src="../assets/site/app-text.webp" width="48" height="48" loading="lazy" alt="">メモ</li></ul>
+        <div class="tiles" id="tiles">
+          <span class="landing" hidden></span><span class="guide guide-x"></span><span class="guide guide-y"></span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+          <div class="bar-widgets"><img data-pic="strip-stocks" loading="lazy" alt=""><img data-pic="strip-calendar" loading="lazy" alt=""></div>
+          <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+        </div>
+      </div>
+      <ul class="notes">
+        <li><strong>ウィンドウはいつも手前。</strong> ウィジェットはデスクトップの上、作業中のウィンドウの後ろにあります。</li>
+        <li><strong>キーですぐに表示。</strong> <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></span> を押すと、少しの間ウィンドウの手前に出てきます。</li>
+        <li><strong>どのモニターにも。</strong> 画面ごとにウィジェットを覚えています。取り外した後も同じです。</li>
+      </ul>
+    </section>
+
+    <section class="part" id="widgets">
+      <div class="words">
+        <h2>ウィジェットを選ぶ。</h2>
+        <p id="status" role="status">一覧を読み込んでいます...</p>
+      </div>
+      <noscript><p>一覧の表示には JavaScript が必要です。ウィジェットはすべて Microsoft Store と WidBar の中にもあります。</p></noscript>
+      <div class="find">
+        <div class="chips" id="kinds" role="group" aria-label="ウィジェットの種類"></div>
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">ウィジェットを検索</span><input id="search" type="search" placeholder="ウィジェットを検索" autocomplete="off"></label>
+      </div>
+      <ul class="cards" id="cards"></ul>
+      <p class="none" id="none" hidden>その名前のウィジェットはまだありません。<a href="#ask">作ってもらう</a>ことができます。</p>
+    </section>
+
+    <section class="part" id="ask">
+      <div class="ask">
+        <div class="ask-words">
+          <h2>欲しいウィジェットを頼む。</h2>
+          <p>ChatGPT や Claude に WidBar のプラグインを追加して、見たいものを自分の言葉で伝えます。ウィジェットは WidBar に届き、チャットを閉じた後も残ります。</p>
+          <h3>ほかのプラグインとつなぐ。</h3>
+          <p>Hevy はトレーニングを、Todoist はタスクを知っています。カレンダーやメールのプラグインもあります。1 回頼むだけで、チャットは名前を挙げたものをすべて読み、あなた自身のアカウントで処理して、答えをウィジェットに表示します。</p>
+          <div class="requests" id="requests" role="group" aria-label="頼み方の例"></div>
+          <p class="fine">チャットが新しいデータを届ける間隔は自分で選べます。そのたびに ChatGPT や Claude のプランの利用分に数えられます。Gemini などのチャットでは、コピーして貼り付けます。</p>
+        </div>
+        <div class="scene ask-scene" id="answer">
+          <div class="bar" aria-hidden="true">
+            <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+            <div class="strip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="start">
+      <h2>始め方。</h2>
+      <ol class="steps">
+        <li><strong>WidBar を入手</strong><a href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store</a> で無料です。</li>
+        <li><strong>ウィジェットを選ぶ</strong>WidBar の中で選ぶと、インストールまで行います。</li>
+        <li><strong>場所を決める</strong>「追加」を押すか、好きな場所にドラッグします。</li>
+      </ol>
+    </section>
+
+    <section class="part" id="developers">
+      <div class="words">
+        <h2>ウィジェットの作り方。</h2>
+        <p>開発者向けです。ウィジェットは C# と WinUI 3 の小さなアプリです。描くのはあなた、タスクバー、開くウィンドウ、設定、テーマは WidBar.SDK が引き受けます。</p>
+      </div>
+      <div class="dev">
+        <ol class="dev-steps">
+          <li><strong>テンプレートから始める</strong><span>2 つのコマンドで、すぐに動く時計のウィジェットができます。それを自分のものに変えていきます。</span><a href="https://github.com/andelby/widbar-widget-template">GitHub のテンプレート</a></li>
+          <li><strong>SDK で作る</strong><span>ガイドでは、タスクバー、ウィンドウ、設定、ボードとデスクトップのタイルを順に説明しています。</span><a href="https://www.nuget.org/packages/WidBar.SDK">NuGet の WidBar.SDK</a><a href="https://github.com/andelby/widbar-widget-template/wiki">ガイド</a></li>
+          <li><strong>Microsoft Store で公開する</strong><span>自分の名前で、自分のアプリとして。</span><a href="https://github.com/andelby/widbar-widget-template/wiki/Packaging-and-Publishing">公開の方法</a></li>
+          <li><strong>一覧に載せる</strong><span>プル リクエストを送ると、このページと WidBar のショーケースに載ります。無料です。</span><a href="https://github.com/andelby/widbar/blob/main/catalog.json">GitHub の一覧</a></li>
+        </ol>
+        <div class="dev-code">
+          <figure>
+            <figcaption>新しいウィジェット</figcaption>
+            <pre tabindex="0"><code><s># Once, in the template's folder</s>
+dotnet new install .
+
+dotnet new widbar-widget -n Contoso.Weather `
+    --PluginId com.contoso.weather `
+    --DisplayName "Contoso Weather"</code></pre>
+          </figure>
+          <figure>
+            <figcaption>自分で書く部分</figcaption>
+            <pre tabindex="0"><code><b>public sealed class</b> WeatherPlugin : WidgetPluginBase
+{
+    <b>public override string</b> Id =&gt; <i>"com.contoso.weather"</i>;
+    <b>public override string</b> Name =&gt; <i>"Weather"</i>;
+    <b>public override int</b> PreviewLogicalWidth =&gt; 180;
+
+    <s>// On the taskbar</s>
+    <b>public override</b> UIElement? CreatePreviewContent() =&gt;
+        <b>new</b> WeatherPreviewView();
+
+    <s>// The window that opens with a click</s>
+    <b>public override</b> UIElement? CreateFlyoutContent() =&gt;
+        <b>new</b> WeatherFlyoutView();
+}</code></pre>
+          </figure>
+          <p><a href="https://discord.gg/DfS27vaPjt">Discord</a> に開発者向けのチャンネルがあります。質問も、作ったものの紹介もできます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="new">
+      <div class="words">
+        <h2>新機能。</h2>
+        <p>多くの変更は、<a href="https://github.com/andelby/widbar/issues">GitHub</a> や <a href="https://discord.gg/DfS27vaPjt">Discord</a> に寄せられた要望から生まれています。</p>
+      </div>
+      <ol class="versions" id="versions"></ol>
+      <button class="quiet" type="button" id="older" hidden>以前のバージョンを表示</button>
+    </section>
+
+    <section class="part" id="questions">
+      <h2>知っておきたいこと。</h2>
+      <div class="answers">
+        <details open><summary>料金はかかりますか?</summary><p>かかりません。WidBar も、このページのウィジェットも Microsoft Store で無料です。</p></details>
+        <details><summary>どの PC で動きますか?</summary><p>Windows 11 バージョン 22H2 以降の PC で動きます。プロセッサは Intel、AMD、ARM に対応しています。</p></details>
+        <details><summary>どの言語で使えますか?</summary><p>15 の言語で使えます。Windows の言語に合わせて表示されます。</p></details>
+        <details><summary>データはどう扱われますか?</summary><p>WidBar は個人情報を収集も販売もしません。詳しくは<a href="../privacy.html">プライバシーのページ</a> (英語) をご覧ください。</p></details>
+        <details id="contact"><summary>うまく動かないときや、アイデアがあるときは?</summary><p><a href="https://discord.gg/DfS27vaPjt">Discord</a> か <a href="https://github.com/andelby/widbar/issues">GitHub</a> でお知らせください。</p></details>
+        <details><summary>開発者としてウィジェットを作れますか?</summary><p>作れます。テンプレート、パッケージ、ガイドがあります。手順は<a href="#developers">ウィジェットの作り方</a>にあります。</p></details>
+      </div>
+    </section>
+
+    <section class="last scene" aria-labelledby="last-title">
+      <img src="../assets/site/widbar-96.png" width="72" height="72" alt="">
+      <h2 id="last-title">WidBar をタスクバーに。</h2>
+      <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store で入手</a>
+      <p class="fine">無料、Windows 11 用。</p>
+      <div class="last-bar" aria-hidden="true"><img data-pic="strip-weather" alt=""><img data-pic="strip-media-bars" alt=""><img data-pic="strip-calendar" alt=""><img data-pic="strip-system" alt=""><img data-pic="strip-stocks" alt=""></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>WidBar は <a href="https://www.linkedin.com/in/andrea-delbello/">Andrea Del Bello</a> が作っています。Microsoft とは提携していません。このページのウィジェットは本物で、データはサンプルです。</p>
+    <p class="foot-links"><a href="../privacy.html">プライバシー</a> <a href="https://www.youtube.com/@andelby">YouTube</a> <a href="https://github.com/andelby/widbar">GitHub</a> <a href="https://discord.gg/DfS27vaPjt">Discord</a></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-name">
+    <button type="button" class="round close" aria-label="閉じる"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="detail-scene scene"></div>
+    <div class="detail-words">
+      <h2 id="detail-name"></h2>
+      <p class="by"></p>
+      <p class="what"></p>
+      <div class="detail-strip"></div>
+      <a class="button"></a>
+    </div>
+  </dialog>
+
+  <script src="../pictures.js?v=29" defer></script>
+  <script src="words.js?v=29" defer></script>
+  <script src="../app.js?v=29" defer></script>
+</body>
+</html>

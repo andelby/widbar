@@ -5,7 +5,7 @@
 <h1 align="center">WidBar</h1>
 
 <p align="center">
-  Live widgets on the Windows 11 taskbar: music, weather, system stats, stocks, news and more.
+  Live widgets on the Windows 11 taskbar and desktop: music, weather, system stats, stocks, news and more.
 </p>
 
 <p align="center">
@@ -97,6 +97,6 @@ Widgets are WinUI 3 apps built on [WidBar.SDK](https://www.nuget.org/packages/Wi
 
 ## This repository
 
-It holds the [website](https://widbar.app), the widget catalog (`catalog.json`) that WidBar's Showcase page reads, the issues and the releases. WidBar's source code is not here. The privacy policy is at [widbar.app/privacy.html](https://widbar.app/privacy.html).
+It holds the [website](https://widbar.app), the widget catalog (`catalog.json`) that WidBar's Showcase page reads, the issues and the releases. WidBar's source code is not here. The website's list of versions is `changelog.json`: each WidBar release adds itself to it, and a title can be written by hand afterwards. The privacy policy is at [widbar.app/privacy.html](https://widbar.app/privacy.html).
 
 To add or update a widget in the catalog, edit its entry in `catalog.json` (add a category first if needed). Every entry needs a unique `id`, the WidBar AppExtension `pluginId`, the Microsoft Store `storeProductId`, a category, publisher, name, summary and description, and a public icon URL. Keep `schemaVersion` at `1` until WidBar reads a newer format.

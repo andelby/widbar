@@ -2,125 +2,86 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080a10">
   <title>Privacy - WidBar</title>
   <meta name="description" content="Privacy policy for WidBar, the WidBar website and the widget showcase.">
-  <link rel="icon" href="assets/widbar-logo.png">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="icon" href="assets/site/widbar-96.png">
+  <script src="theme.js?v=3"></script>
+  <link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="https://apps.microsoft.com/detail/9pkldnm83tp9" aria-label="Download WidBar from Microsoft Store">
-      <img class="brand-logo" src="assets/widbar-logo.png" alt="" aria-hidden="true">
-      <span>
-        <strong>WidBar</strong>
-        <small>Privacy</small>
-      </span>
-    </a>
+  <a class="skip" href="#content">Skip to the content</a>
 
-    <nav class="top-nav" aria-label="Primary navigation">
+  <header class="head over">
+    <a class="brand" href="./"><img src="assets/site/widbar-96.png" width="30" height="30" alt="">WidBar</a>
+    <nav aria-label="Main">
       <a href="./#features">Features</a>
-      <a href="./#showcase">Widgets</a>
+      <a href="./#desktop">Desktop</a>
+      <a href="./#widgets">Widgets</a>
+      <a href="./#ask">Make your own</a>
       <a href="./#developers">Developers</a>
-      <a href="./#contact">Contact</a>
+      <a href="./#new">What's new</a>
     </nav>
-
-    <a class="button button-secondary" href="./">Back to site</a>
+    <div class="head-end">
+      <a class="button button-small" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Get it free</a>
+    </div>
   </header>
 
-  <main>
-    <section class="privacy-page">
-      <p class="eyebrow">Privacy</p>
-      <h1>Privacy Policy.</h1>
-      <p class="hero-text">
-        Effective date: July 4, 2026. This page explains how WidBar, the WidBar website
-        and the widget showcase handle personal information.
-      </p>
-
-      <div class="privacy-content">
-        <article>
-          <h2>Personal information</h2>
-          <p>
-            WidBar does not collect, use or sell your personal information. The WidBar
-            website is a static site and does not include account login, forms, payments
-            or user profiles.
-          </p>
-        </article>
-
-        <article>
-          <h2>Microsoft services</h2>
-          <p>
-            WidBar and its widgets are distributed through Microsoft Store and may use
-            Microsoft platform services. Microsoft may collect, monitor or analyze
-            information according to its own privacy policies.
-          </p>
-        </article>
-
-        <article>
-          <h2>Calendar accounts and Google user data</h2>
-          <p>
-            The Calendar widget can connect a Microsoft 365 or Google Calendar account,
-            or subscribe to an ICS calendar address. Connecting is always something you
-            start yourself, and the widget asks Google only for the list of calendars you
-            are subscribed to and the events inside them, so that it can show your day on
-            the taskbar and create an event when you ask it to.
-          </p>
-          <p>
-            That information is used on your own PC and nowhere else. Events are held in
-            memory while the widget is running and are never written to disk. The sign-in
-            token is kept in the Windows Credential Manager, and the only things stored
-            in the widget's own folder are the name and address of the connected account,
-            so the settings page can show you which account is connected.
-          </p>
-          <p>
-            Calendar information is never sent to WidBar, to its author, or to any other
-            party: the traffic goes directly between your PC and the calendar provider.
-            It is not used for advertising, is not sold, and is not used to train any
-            model. Choosing Disconnect in the widget's settings deletes the stored token
-            and the account entry; you can also withdraw access at any time from your
-            Google Account's security settings, at
-            <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-          </p>
-        </article>
-
-        <article>
-          <h2>Widget showcase</h2>
-          <p>
-            The showcase loads a public widget catalog to display available widgets. The
-            catalog contains public metadata such as widget name, description, category,
-            publisher, icon URL and Microsoft Store product links.
-          </p>
-        </article>
-
-        <article>
-          <h2>Third-party widgets</h2>
-          <p>
-            Some widgets may be created and published by developers other than Andrea
-            Del Bello. I am not responsible for widgets, services, data collection,
-            behavior or content provided by third-party widget developers. Please review
-            the Microsoft Store listing and privacy information for each widget you install.
-          </p>
-        </article>
-
-        <article>
-          <h2>External links and contact</h2>
-          <p>
-            Links to Microsoft Store, GitHub, Discord, email and LinkedIn open external
-            services. If you contact WidBar, the information you choose to send is used
-            to respond to your message or support request.
-          </p>
-        </article>
-
-        <article>
-          <h2>Changes to this policy</h2>
-          <p>
-            This Privacy Policy may be updated at any time. You should check this page
-            periodically for changes.
-          </p>
-        </article>
+  <main class="part policy" id="content">
+    <h1>Privacy Policy.</h1>
+    <p class="lead">Effective date: July 4, 2026. This page explains how WidBar, the WidBar website and the widget showcase handle personal information.</p>
+    <section>
+      <h2>Personal information</h2>
+      <div>
+        <p>WidBar does not collect, use or sell your personal information. The WidBar website is a static site and does not include account login, forms, payments or user profiles.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Microsoft services</h2>
+      <div>
+        <p>WidBar and its widgets are distributed through Microsoft Store and may use Microsoft platform services. Microsoft may collect, monitor or analyze information according to its own privacy policies.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Calendar accounts and Google user data</h2>
+      <div>
+        <p>The Calendar widget can connect a Microsoft 365 or Google Calendar account, or subscribe to an ICS calendar address. Connecting is always something you start yourself, and the widget asks Google only for the list of calendars you are subscribed to and the events inside them, so that it can show your day on the taskbar and create an event when you ask it to.</p>
+        <p>That information is used on your own PC and nowhere else. Events are held in memory while the widget is running and are never written to disk. The sign-in token is kept in the Windows Credential Manager, and the only things stored in the widget's own folder are the name and address of the connected account, so the settings page can show you which account is connected.</p>
+        <p>Calendar information is never sent to WidBar, to its author, or to any other party: the traffic goes directly between your PC and the calendar provider. It is not used for advertising, is not sold, and is not used to train any model. Choosing Disconnect in the widget's settings deletes the stored token and the account entry; you can also withdraw access at any time from your Google Account's security settings, at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Widget showcase</h2>
+      <div>
+        <p>The showcase loads a public widget catalog to display available widgets. The catalog contains public metadata such as widget name, description, category, publisher, icon URL and Microsoft Store product links.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Third-party widgets</h2>
+      <div>
+        <p>Some widgets may be created and published by developers other than Andrea Del Bello. I am not responsible for widgets, services, data collection, behavior or content provided by third-party widget developers. Please review the Microsoft Store listing and privacy information for each widget you install.</p>
+      </div>
+    </section>
+    <section>
+      <h2>External links and contact</h2>
+      <div>
+        <p>Links to Microsoft Store, GitHub, Discord, email and LinkedIn open external services. If you contact WidBar, the information you choose to send is used to respond to your message or support request.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Changes to this policy</h2>
+      <div>
+        <p>This Privacy Policy may be updated at any time. You should check this page periodically for changes.</p>
       </div>
     </section>
   </main>
+
+  <footer class="foot">
+    <p><a href="./">Back to WidBar</a></p>
+    <p class="foot-links"><a href="https://github.com/andelby/widbar">GitHub</a> <a href="https://discord.gg/DfS27vaPjt">Discord</a></p>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080a10">
+  <title>WidBar : des widgets en direct dans la barre des tâches de Windows 11</title>
+  <meta name="description" content="WidBar est une application gratuite qui met des widgets en direct dans la barre des tâches et sur le bureau de Windows 11 : météo, calendrier, musique, état du PC, bourse, notes et plus.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://widbar.app/fr/">
+  <meta property="og:title" content="WidBar : des widgets en direct dans la barre des tâches de Windows 11">
+  <meta property="og:description" content="Une application gratuite pour Windows 11. La météo, la musique, votre prochaine réunion, la bourse et l'état du PC sont dans la barre des tâches et s'ouvrent d'un clic.">
+  <meta property="og:image" content="https://widbar.app/assets/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Une barre des tâches Windows 11 avec des widgets WidBar et, au-dessus, le widget météo ouvert">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://widbar.app/fr/">
+  <link rel="alternate" hreflang="en" href="https://widbar.app/">
+  <link rel="alternate" hreflang="de" href="https://widbar.app/de/">
+  <link rel="alternate" hreflang="es" href="https://widbar.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://widbar.app/fr/">
+  <link rel="alternate" hreflang="it" href="https://widbar.app/it/">
+  <link rel="alternate" hreflang="nl" href="https://widbar.app/nl/">
+  <link rel="alternate" hreflang="pl" href="https://widbar.app/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://widbar.app/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://widbar.app/pt-pt/">
+  <link rel="alternate" hreflang="ru" href="https://widbar.app/ru/">
+  <link rel="alternate" hreflang="uk" href="https://widbar.app/uk/">
+  <link rel="alternate" hreflang="ja" href="https://widbar.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://widbar.app/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://widbar.app/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://widbar.app/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://widbar.app/">
+  <link rel="icon" href="../assets/site/widbar-96.png">
+  <script src="../theme.js?v=3"></script>
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip" href="#features">Aller au contenu</a>
+
+  <svg hidden>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.6" cy="8.6" r="5.1"/><path d="m12.4 12.4 4.1 4.1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M4.5 15.5l1.1-1.1M14.4 5.6l1.1-1.1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><path d="M15.9 12.6A6.6 6.6 0 0 1 7.6 4.2a6.6 6.6 0 1 0 8.3 8.4Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 20 20"><path d="M2.8 8.2a10.4 10.4 0 0 1 14.4 0M5.3 11a6.8 6.8 0 0 1 9.4 0M7.8 13.7a3.2 3.2 0 0 1 4.4 0"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 20 20"><path d="M3.5 8v4h2.8l3.6 3V5L6.3 8H3.5ZM12.6 7.6a3.4 3.4 0 0 1 0 4.8M14.8 5.6a6.2 6.2 0 0 1 0 8.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2.1 2 3.2 4.4 3.2 7.2s-1.1 5.2-3.2 7.2c-2.1-2-3.2-4.4-3.2-7.2S7.9 4.8 10 2.8Z"/></symbol>
+  </svg>
+
+  <header class="head">
+    <a class="brand" href="#top"><img src="../assets/site/widbar-96.png" width="30" height="30" alt="">WidBar</a>
+    <nav aria-label="Menu principal">
+      <a href="#features">Fonctions</a>
+      <a href="#desktop">Bureau</a>
+      <a href="#widgets">Widgets</a>
+      <a href="#ask">Créer le vôtre</a>
+      <a href="#developers">Développeurs</a>
+      <a href="#new">Nouveautés</a>
+    </nav>
+    <div class="head-end">
+      <button type="button" class="round" popovertarget="langs" aria-label="Langue"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></button>
+      <nav class="langs" id="langs" popover aria-label="Langue"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" aria-current="page" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a><a href="../pl/" lang="pl" hreflang="pl">Polski</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../uk/" lang="uk" hreflang="uk">Українська</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
+      <button type="button" class="round" id="theme" aria-label="Passer du clair au sombre"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="button button-small" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero scene" id="top" aria-labelledby="title">
+      <div class="hero-words">
+        <h1 id="title">Des widgets en direct dans la barre des tâches de Windows&nbsp;11.</h1>
+        <p class="lead">La météo, votre musique, la prochaine réunion et l'état de votre PC, dans l'espace vide de la barre des tâches. Cliquez sur un widget et sa fenêtre s'ouvre.</p>
+        <div class="actions">
+          <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Télécharger sur le Microsoft Store</a>
+          <button class="quiet" type="button" id="send" hidden>Envoyer le lien à mon PC</button>
+        </div>
+        <p class="fine">Gratuit, pour Windows 11. Noté 4,8 sur 5 sur le Microsoft Store.</p>
+      </div>
+      <div class="open-window" id="window"></div>
+      <div class="bar" id="bar">
+        <div class="bar-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i class="on"><img src="../assets/site/app-explorer.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" alt=""></i></div>
+        <div class="bar-widgets" id="bar-widgets" role="group" aria-label="Une barre des tâches avec des widgets WidBar. Chacun ouvre sa fenêtre."></div>
+        <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+      </div>
+    </section>
+
+    <section class="said" aria-label="Ce qu'on dit de WidBar">
+      <p><strong>4,8 sur 5</strong><span>341 évaluations sur le Microsoft Store</span></p>
+      <p><strong>"Une nouvelle application remplit l'espace vide de votre barre des tâches"</strong><span><a href="https://www.windowscentral.com/software-apps/this-free-app-puts-microsoft-to-shame-by-bringing-widgets-to-the-windows-11-taskbar">Windows Central</a></span></p>
+      <p><strong>Gratuit</strong><span>l'application et tous les widgets de WidBar</span></p>
+    </section>
+
+    <section class="part" id="features">
+      <div class="words">
+        <h2>Fait pour la place que vous n'utilisez pas.</h2>
+        <p>Il y a de la place dans la barre des tâches entre vos applications et l'horloge. WidBar la mesure et y garde vos widgets.</p>
+      </div>
+      <div class="grid">
+        <article class="cell wide styles-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><img id="style-strip" data-pic="strip-media-bars" alt="Le widget Media dans la barre des tâches : la pochette, la chanson et un graphique animé du son"></div></div>
+          <h3>Chaque widget a son propre style.</h3>
+          <p>Choisissez ce qu'il montre, sa largeur et son dessin. À lui seul, le widget Media dessine le son de huit façons.</p>
+          <div class="chips" id="styles" role="group" aria-label="Comment le widget Media dessine le son"></div>
+        </article>
+        <article class="cell stack-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><div class="stack" id="stack" tabindex="0" role="group" aria-label="Quatre widgets au même endroit. Utilisez les flèches haut et bas."></div></div></div>
+          <h3>Plusieurs au même endroit.</h3>
+          <p>Empilez-les et ils se relaient. Ou tournez la molette de la souris dessus : cela marche aussi ici.</p>
+          <div class="chips"><button type="button" id="stack-next">Widget suivant</button></div>
+        </article>
+        <article class="cell full" id="board">
+          <div class="scene board-screen"><div class="glass"><img data-pic="board" alt="Le tableau en plein écran, avec de vrais widgets : la météo de la semaine, un match, une horloge, la prochaine réunion, la musique, des outils rapides, l'état du PC, la bourse, la batterie d'une souris, les actualités, le temps de concentration et le presse-papiers"></div></div>
+          <h3>Tous sur une page.</h3>
+          <p>Appuyez sur <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd></span> et le tableau couvre tout l'écran, avec vos widgets côte à côte. Appuyez encore et il disparaît.</p>
+        </article>
+        <article class="cell wide room-cell">
+          <div class="scene cell-scene"><div class="mini-bar" id="room"><div class="room-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i></div><div class="room-widgets"><img data-pic="strip-sports" alt=""><img data-pic="strip-weather" alt=""></div></div></div>
+          <h3>Vos applications d'abord.</h3>
+          <p>Ouvrez d'autres applications et les widgets se poussent. Fermez-les et ils reviennent.</p>
+          <div class="chips"><button type="button" id="room-open">Ouvrir une application</button><button type="button" id="room-close">Tout fermer</button></div>
+        </article>
+        <article class="cell theme-cell">
+          <div class="scene cell-scene"><div class="halves"><img class="half-light" src="../assets/site/tile-focus-light.webp" width="360" height="240" loading="lazy" alt=""><img class="half-dark" src="../assets/site/tile-focus-dark.webp" width="360" height="240" loading="lazy" alt="Le widget Pomodoro Focus, moitié en thème clair et moitié en thème sombre"></div></div>
+          <h3>Clair ou sombre, comme Windows.</h3>
+          <p>Les widgets suivent le thème que vous utilisez, même quand vous en changez.</p>
+          <div class="chips"><button type="button" id="theme-too">Essayer sur cette page</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="part" id="desktop">
+      <div class="desk scene" id="desk" data-look="acrylic">
+        <div class="desk-words">
+          <h2>Sur le bureau aussi.</h2>
+          <p>Faites glisser les widgets où vous voulez et donnez-leur la taille voulue. Essayez ici : déposez-en un sur un autre et ils échangent leur place.</p>
+          <fieldset class="looks">
+            <legend>Arrière-plan</legend>
+            <label><input type="radio" name="look" value="acrylic" checked><span>Acrylique</span></label>
+            <label><input type="radio" name="look" value="transparent"><span>Transparent</span></label>
+            <label><input type="radio" name="look" value="solid"><span>Uni</span></label>
+          </fieldset>
+        </div>
+        <ul class="desk-icons" aria-hidden="true"><li><img src="../assets/site/app-bin.webp" width="48" height="48" loading="lazy" alt="">Corbeille</li><li><img src="../assets/site/app-pc.webp" width="48" height="48" loading="lazy" alt="">Ce PC</li><li><img src="../assets/site/app-edge.webp" width="48" height="48" loading="lazy" alt="">Microsoft Edge</li><li><img src="../assets/site/app-folder.webp" width="48" height="48" loading="lazy" alt="">Vacances</li><li><img src="../assets/site/app-text.webp" width="48" height="48" loading="lazy" alt="">Notes</li></ul>
+        <div class="tiles" id="tiles">
+          <span class="landing" hidden></span><span class="guide guide-x"></span><span class="guide guide-y"></span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+          <div class="bar-widgets"><img data-pic="strip-stocks" loading="lazy" alt=""><img data-pic="strip-calendar" loading="lazy" alt=""></div>
+          <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+        </div>
+      </div>
+      <ul class="notes">
+        <li><strong>Les fenêtres restent devant.</strong> Vos widgets sont sur le bureau, sous ce que vous êtes en train de faire.</li>
+        <li><strong>Une touche pour les voir.</strong> <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></span> les amène un instant devant vos fenêtres.</li>
+        <li><strong>Chaque écran.</strong> Chaque écran garde ses widgets, même après l'avoir débranché.</li>
+      </ul>
+    </section>
+
+    <section class="part" id="widgets">
+      <div class="words">
+        <h2>Choisissez vos widgets.</h2>
+        <p id="status" role="status">Chargement de la liste...</p>
+      </div>
+      <noscript><p>La liste a besoin de JavaScript. Tous les widgets sont aussi sur le Microsoft Store et dans WidBar.</p></noscript>
+      <div class="find">
+        <div class="chips" id="kinds" role="group" aria-label="Type de widget"></div>
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">Rechercher un widget</span><input id="search" type="search" placeholder="Rechercher un widget" autocomplete="off"></label>
+      </div>
+      <ul class="cards" id="cards"></ul>
+      <p class="none" id="none" hidden>Pas encore de widget avec ce nom. Vous pouvez <a href="#ask">le demander</a>.</p>
+    </section>
+
+    <section class="part" id="ask">
+      <div class="ask">
+        <div class="ask-words">
+          <h2>Demandez celui que vous voulez.</h2>
+          <p>Ajoutez le plugin WidBar à ChatGPT ou Claude et dites ce que vous voulez voir, avec vos propres mots. Le widget arrive dans WidBar et y reste quand la conversation est fermée.</p>
+          <h3>Associez-le à vos autres plugins.</h3>
+          <p>Hevy connaît vos entraînements, Todoist vos tâches, et il y a des plugins pour votre calendrier et vos e-mails. En une seule demande, l'assistant lit tous ceux que vous nommez, fait le travail avec votre propre compte et met la réponse dans le widget.</p>
+          <div class="requests" id="requests" role="group" aria-label="Exemples de demandes"></div>
+          <p class="fine">Vous choisissez à quel rythme l'assistant apporte de nouvelles données, et chaque fois compte dans votre forfait ChatGPT ou Claude. Avec Gemini et d'autres assistants, on copie et on colle.</p>
+        </div>
+        <div class="scene ask-scene" id="answer">
+          <div class="bar" aria-hidden="true">
+            <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+            <div class="strip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="start">
+      <h2>Comment commencer.</h2>
+      <ol class="steps">
+        <li><strong>Installez WidBar</strong>C'est gratuit sur le <a href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store</a>.</li>
+        <li><strong>Choisissez des widgets</strong>Faites votre choix dans WidBar, qui les installe pour vous.</li>
+        <li><strong>Mettez-les en place</strong>Appuyez sur Ajouter, ou faites-les glisser où vous voulez.</li>
+      </ol>
+    </section>
+
+    <section class="part" id="developers">
+      <div class="words">
+        <h2>Comment créer un widget.</h2>
+        <p>Pour les développeurs. Un widget est une petite application en C# et WinUI 3. Vous le dessinez, et WidBar.SDK s'occupe de la barre des tâches, de la fenêtre qui s'ouvre, des paramètres et des thèmes.</p>
+      </div>
+      <div class="dev">
+        <ol class="dev-steps">
+          <li><strong>Partez du modèle</strong><span>Deux commandes vous donnent un widget qui marche déjà, une horloge, à transformer en le vôtre.</span><a href="https://github.com/andelby/widbar-widget-template">Le modèle sur GitHub</a></li>
+          <li><strong>Construisez-le avec le SDK</strong><span>Le guide explique la barre des tâches, la fenêtre, les paramètres et les vignettes pour le tableau et le bureau.</span><a href="https://www.nuget.org/packages/WidBar.SDK">WidBar.SDK sur NuGet</a><a href="https://github.com/andelby/widbar-widget-template/wiki">Guide</a></li>
+          <li><strong>Publiez-le sur le Microsoft Store</strong><span>Sous votre nom, comme votre propre application.</span><a href="https://github.com/andelby/widbar-widget-template/wiki/Packaging-and-Publishing">Comment publier</a></li>
+          <li><strong>Mettez-le dans la liste</strong><span>Une pull request l'ajoute à cette page et à la Galerie de WidBar. C'est gratuit.</span><a href="https://github.com/andelby/widbar/blob/main/catalog.json">La liste sur GitHub</a></li>
+        </ol>
+        <div class="dev-code">
+          <figure>
+            <figcaption>Un nouveau widget</figcaption>
+            <pre tabindex="0"><code><s># Once, in the template's folder</s>
+dotnet new install .
+
+dotnet new widbar-widget -n Contoso.Weather `
+    --PluginId com.contoso.weather `
+    --DisplayName "Contoso Weather"</code></pre>
+          </figure>
+          <figure>
+            <figcaption>Ce que vous écrivez</figcaption>
+            <pre tabindex="0"><code><b>public sealed class</b> WeatherPlugin : WidgetPluginBase
+{
+    <b>public override string</b> Id =&gt; <i>"com.contoso.weather"</i>;
+    <b>public override string</b> Name =&gt; <i>"Weather"</i>;
+    <b>public override int</b> PreviewLogicalWidth =&gt; 180;
+
+    <s>// On the taskbar</s>
+    <b>public override</b> UIElement? CreatePreviewContent() =&gt;
+        <b>new</b> WeatherPreviewView();
+
+    <s>// The window that opens with a click</s>
+    <b>public override</b> UIElement? CreateFlyoutContent() =&gt;
+        <b>new</b> WeatherFlyoutView();
+}</code></pre>
+          </figure>
+          <p>Il y a un salon pour les développeurs sur <a href="https://discord.gg/DfS27vaPjt">Discord</a>, pour demander de l'aide et montrer ce que vous avez fait.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="new">
+      <div class="words">
+        <h2>Nouveautés.</h2>
+        <p>Beaucoup de changements viennent de ce que les gens demandent sur <a href="https://github.com/andelby/widbar/issues">GitHub</a> et <a href="https://discord.gg/DfS27vaPjt">Discord</a>.</p>
+      </div>
+      <ol class="versions" id="versions"></ol>
+      <button class="quiet" type="button" id="older" hidden>Afficher les versions précédentes</button>
+    </section>
+
+    <section class="part" id="questions">
+      <h2>Bon à savoir.</h2>
+      <div class="answers">
+        <details open><summary>Combien ça coûte ?</summary><p>Rien. WidBar et les widgets de cette page sont gratuits sur le Microsoft Store.</p></details>
+        <details><summary>Sur quels PC fonctionne-t-il ?</summary><p>Sur tout PC avec Windows 11, version 22H2 ou ultérieure, avec un processeur Intel, AMD ou ARM.</p></details>
+        <details><summary>Quelles langues parle-t-il ?</summary><p>Quinze, et il suit celle de Windows.</p></details>
+        <details><summary>Et mes données ?</summary><p>WidBar ne collecte pas et ne vend pas vos informations personnelles. Les détails sont sur la <a href="../privacy.html">page de confidentialité</a>, en anglais.</p></details>
+        <details id="contact"><summary>Quelque chose ne marche pas, ou j'ai une idée.</summary><p>Dites-le-nous sur <a href="https://discord.gg/DfS27vaPjt">Discord</a> ou <a href="https://github.com/andelby/widbar/issues">GitHub</a>.</p></details>
+        <details><summary>Puis-je créer un widget en tant que développeur ?</summary><p>Oui, avec un modèle, un paquet et un guide. Les étapes sont dans <a href="#developers">Comment créer un widget</a>.</p></details>
+      </div>
+    </section>
+
+    <section class="last scene" aria-labelledby="last-title">
+      <img src="../assets/site/widbar-96.png" width="72" height="72" alt="">
+      <h2 id="last-title">Mettez WidBar dans votre barre des tâches.</h2>
+      <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Télécharger sur le Microsoft Store</a>
+      <p class="fine">Gratuit, pour Windows 11.</p>
+      <div class="last-bar" aria-hidden="true"><img data-pic="strip-weather" alt=""><img data-pic="strip-media-bars" alt=""><img data-pic="strip-calendar" alt=""><img data-pic="strip-system" alt=""><img data-pic="strip-stocks" alt=""></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>WidBar est créé par <a href="https://www.linkedin.com/in/andrea-delbello/">Andrea Del Bello</a>. Il n'est pas affilié à Microsoft. Les widgets de cette page sont les vrais, avec des données d'exemple.</p>
+    <p class="foot-links"><a href="../privacy.html">Confidentialité</a> <a href="https://www.youtube.com/@andelby">YouTube</a> <a href="https://github.com/andelby/widbar">GitHub</a> <a href="https://discord.gg/DfS27vaPjt">Discord</a></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-name">
+    <button type="button" class="round close" aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="detail-scene scene"></div>
+    <div class="detail-words">
+      <h2 id="detail-name"></h2>
+      <p class="by"></p>
+      <p class="what"></p>
+      <div class="detail-strip"></div>
+      <a class="button"></a>
+    </div>
+  </dialog>
+
+  <script src="../pictures.js?v=29" defer></script>
+  <script src="words.js?v=29" defer></script>
+  <script src="../app.js?v=29" defer></script>
+</body>
+</html>

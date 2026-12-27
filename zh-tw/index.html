@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080a10">
+  <title>WidBar：Windows 11 工作列上的即時小工具</title>
+  <meta name="description" content="WidBar 是一款免費應用程式，可在 Windows 11 的工作列和桌面上放置即時小工具：天氣、行事曆、音樂、電腦狀態、股票、便箋等。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://widbar.app/zh-tw/">
+  <meta property="og:title" content="WidBar：Windows 11 工作列上的即時小工具">
+  <meta property="og:description" content="適用於 Windows 11 的免費應用程式。天氣、音樂、下一場會議、股票和電腦狀態就在工作列上，按一下即可開啟。">
+  <meta property="og:image" content="https://widbar.app/assets/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="放著 WidBar 小工具的 Windows 11 工作列，上方是開啟的天氣小工具">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://widbar.app/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://widbar.app/">
+  <link rel="alternate" hreflang="de" href="https://widbar.app/de/">
+  <link rel="alternate" hreflang="es" href="https://widbar.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://widbar.app/fr/">
+  <link rel="alternate" hreflang="it" href="https://widbar.app/it/">
+  <link rel="alternate" hreflang="nl" href="https://widbar.app/nl/">
+  <link rel="alternate" hreflang="pl" href="https://widbar.app/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://widbar.app/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://widbar.app/pt-pt/">
+  <link rel="alternate" hreflang="ru" href="https://widbar.app/ru/">
+  <link rel="alternate" hreflang="uk" href="https://widbar.app/uk/">
+  <link rel="alternate" hreflang="ja" href="https://widbar.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://widbar.app/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://widbar.app/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://widbar.app/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://widbar.app/">
+  <link rel="icon" href="../assets/site/widbar-96.png">
+  <script src="../theme.js?v=3"></script>
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip" href="#features">跳到內容</a>
+
+  <svg hidden>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.6" cy="8.6" r="5.1"/><path d="m12.4 12.4 4.1 4.1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M4.5 15.5l1.1-1.1M14.4 5.6l1.1-1.1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><path d="M15.9 12.6A6.6 6.6 0 0 1 7.6 4.2a6.6 6.6 0 1 0 8.3 8.4Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 20 20"><path d="M2.8 8.2a10.4 10.4 0 0 1 14.4 0M5.3 11a6.8 6.8 0 0 1 9.4 0M7.8 13.7a3.2 3.2 0 0 1 4.4 0"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 20 20"><path d="M3.5 8v4h2.8l3.6 3V5L6.3 8H3.5ZM12.6 7.6a3.4 3.4 0 0 1 0 4.8M14.8 5.6a6.2 6.2 0 0 1 0 8.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2.1 2 3.2 4.4 3.2 7.2s-1.1 5.2-3.2 7.2c-2.1-2-3.2-4.4-3.2-7.2S7.9 4.8 10 2.8Z"/></symbol>
+  </svg>
+
+  <header class="head">
+    <a class="brand" href="#top"><img src="../assets/site/widbar-96.png" width="30" height="30" alt="">WidBar</a>
+    <nav aria-label="主選單">
+      <a href="#features">功能</a>
+      <a href="#desktop">桌面</a>
+      <a href="#widgets">小工具</a>
+      <a href="#ask">自己做一個</a>
+      <a href="#developers">開發人員</a>
+      <a href="#new">新功能</a>
+    </nav>
+    <div class="head-end">
+      <button type="button" class="round" popovertarget="langs" aria-label="語言"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></button>
+      <nav class="langs" id="langs" popover aria-label="語言"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a><a href="../pl/" lang="pl" hreflang="pl">Polski</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../uk/" lang="uk" hreflang="uk">Українська</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../zh-tw/" lang="zh-TW" aria-current="page" hreflang="zh-TW">繁體中文</a></nav>
+      <button type="button" class="round" id="theme" aria-label="切換淺色和深色"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="button button-small" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">免費取得</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero scene" id="top" aria-labelledby="title">
+      <div class="hero-words">
+        <h1 id="title">Windows&nbsp;11 工作列上的&#8203;即時小工具。</h1>
+        <p class="lead">天氣、音樂、下一場會議和電腦狀態，就放在工作列的空白處。按一下小工具，就會開啟它的視窗。</p>
+        <div class="actions">
+          <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">從 Microsoft Store 取得</a>
+          <button class="quiet" type="button" id="send" hidden>把連結傳到我的電腦</button>
+        </div>
+        <p class="fine">免費，適用於 Windows 11。Microsoft Store 評分 4.8（滿分 5 分）。</p>
+      </div>
+      <div class="open-window" id="window"></div>
+      <div class="bar" id="bar">
+        <div class="bar-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i class="on"><img src="../assets/site/app-explorer.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" alt=""></i></div>
+        <div class="bar-widgets" id="bar-widgets" role="group" aria-label="放著 WidBar 小工具的工作列。每個小工具都會開啟自己的視窗。"></div>
+        <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+      </div>
+    </section>
+
+    <section class="said" aria-label="大家怎麼說">
+      <p><strong>4.8 分（滿分 5 分）</strong><span>Microsoft Store 上的 341 個評分</span></p>
+      <p><strong>「一款新應用程式填補了工作列的空白處」</strong><span><a href="https://www.windowscentral.com/software-apps/this-free-app-puts-microsoft-to-shame-by-bringing-widgets-to-the-windows-11-taskbar">Windows Central</a></span></p>
+      <p><strong>免費</strong><span>應用程式本身和 WidBar 的所有小工具</span></p>
+    </section>
+
+    <section class="part" id="features">
+      <div class="words">
+        <h2>善用&#8203;您沒在用的&#8203;空間。</h2>
+        <p>工作列上，應用程式和時鐘之間有一塊空白。WidBar 會測量它，並把小工具放在裡面。</p>
+      </div>
+      <div class="grid">
+        <article class="cell wide styles-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><img id="style-strip" data-pic="strip-media-bars" alt="工作列上的 Media 小工具：封面、歌曲和隨聲音變化的圖形"></div></div>
+          <h3>每個小工具都有自己的樣子。</h3>
+          <p>選擇它顯示什麼、有多寬、怎麼繪製。光是 Media 小工具，就有八種繪製聲音的方式。</p>
+          <div class="chips" id="styles" role="group" aria-label="Media 小工具繪製聲音的方式"></div>
+        </article>
+        <article class="cell stack-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><div class="stack" id="stack" tabindex="0" role="group" aria-label="一個位置上的四個小工具。使用上下方向鍵切換。"></div></div></div>
+          <h3>一個位置放多個。</h3>
+          <p>把它們疊在一起，就會輪流顯示。也可以在上面滾動滑鼠滾輪：在這裡同樣可以試試。</p>
+          <div class="chips"><button type="button" id="stack-next">下一個小工具</button></div>
+        </article>
+        <article class="cell full" id="board">
+          <div class="scene board-screen"><div class="glass"><img data-pic="board" alt="全螢幕面板上的真實小工具：本週天氣、一場比賽、時鐘、下一場會議、音樂、快速工具、電腦狀態、股票、滑鼠電量、新聞、專注時間和剪貼簿"></div></div>
+          <h3>全部放在一個頁面。</h3>
+          <p>按 <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd></span>，面板就會填滿整個螢幕，小工具並排顯示。再按一次就會消失。</p>
+        </article>
+        <article class="cell wide room-cell">
+          <div class="scene cell-scene"><div class="mini-bar" id="room"><div class="room-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i></div><div class="room-widgets"><img data-pic="strip-sports" alt=""><img data-pic="strip-weather" alt=""></div></div></div>
+          <h3>您的應用程式優先。</h3>
+          <p>開啟更多應用程式，小工具就會讓出位置。關閉應用程式，它們又會回來。</p>
+          <div class="chips"><button type="button" id="room-open">開啟一個應用程式</button><button type="button" id="room-close">全部關閉</button></div>
+        </article>
+        <article class="cell theme-cell">
+          <div class="scene cell-scene"><div class="halves"><img class="half-light" src="../assets/site/tile-focus-light.webp" width="360" height="240" loading="lazy" alt=""><img class="half-dark" src="../assets/site/tile-focus-dark.webp" width="360" height="240" loading="lazy" alt="Pomodoro Focus 小工具，一半為淺色佈景主題，一半為深色佈景主題"></div></div>
+          <h3>淺色或深色，和 Windows 一致。</h3>
+          <p>小工具會跟隨您使用的佈景主題，切換時也一樣。</p>
+          <div class="chips"><button type="button" id="theme-too">在此頁面試試</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="part" id="desktop">
+      <div class="desk scene" id="desk" data-look="acrylic">
+        <div class="desk-words">
+          <h2>桌面上&#8203;也可以。</h2>
+          <p>把小工具拖曳到喜歡的位置，調成想要的大小。在這裡試試：把一個放到另一個上面，它們就會交換位置。</p>
+          <fieldset class="looks">
+            <legend>背景</legend>
+            <label><input type="radio" name="look" value="acrylic" checked><span>壓克力</span></label>
+            <label><input type="radio" name="look" value="transparent"><span>透明</span></label>
+            <label><input type="radio" name="look" value="solid"><span>純色</span></label>
+          </fieldset>
+        </div>
+        <ul class="desk-icons" aria-hidden="true"><li><img src="../assets/site/app-bin.webp" width="48" height="48" loading="lazy" alt="">資源回收筒</li><li><img src="../assets/site/app-pc.webp" width="48" height="48" loading="lazy" alt="">本機</li><li><img src="../assets/site/app-edge.webp" width="48" height="48" loading="lazy" alt="">Microsoft Edge</li><li><img src="../assets/site/app-folder.webp" width="48" height="48" loading="lazy" alt="">假期</li><li><img src="../assets/site/app-text.webp" width="48" height="48" loading="lazy" alt="">便箋</li></ul>
+        <div class="tiles" id="tiles">
+          <span class="landing" hidden></span><span class="guide guide-x"></span><span class="guide guide-y"></span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+          <div class="bar-widgets"><img data-pic="strip-stocks" loading="lazy" alt=""><img data-pic="strip-calendar" loading="lazy" alt=""></div>
+          <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+        </div>
+      </div>
+      <ul class="notes">
+        <li><strong>視窗始終在前面。</strong>小工具放在桌面上，位於您正在使用的視窗下方。</li>
+        <li><strong>一組快速鍵就能看到。</strong><span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></span> 會讓它們暫時顯示在視窗前面。</li>
+        <li><strong>每台顯示器。</strong>每個螢幕都會記住自己的小工具，拔除後也一樣。</li>
+      </ul>
+    </section>
+
+    <section class="part" id="widgets">
+      <div class="words">
+        <h2>選擇&#8203;您的小工具。</h2>
+        <p id="status" role="status">正在載入清單...</p>
+      </div>
+      <noscript><p>清單需要 JavaScript。所有小工具也都在 Microsoft Store 和 WidBar 中。</p></noscript>
+      <div class="find">
+        <div class="chips" id="kinds" role="group" aria-label="小工具類型"></div>
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">搜尋小工具</span><input id="search" type="search" placeholder="搜尋小工具" autocomplete="off"></label>
+      </div>
+      <ul class="cards" id="cards"></ul>
+      <p class="none" id="none" hidden>還沒有這個名稱的小工具。您可以<a href="#ask">提出要求</a>。</p>
+    </section>
+
+    <section class="part" id="ask">
+      <div class="ask">
+        <div class="ask-words">
+          <h2>想要什麼小工具，&#8203;說出來。</h2>
+          <p>把 WidBar 外掛程式新增到 ChatGPT 或 Claude，用自己的話說出想看的內容。小工具會出現在 WidBar 中，關閉聊天後也會保留。</p>
+          <h3>與其他外掛程式結合使用。</h3>
+          <p>Hevy 知道您的訓練，Todoist 知道您的工作，行事曆和郵件也有外掛程式。只需一次要求，聊天就會讀取您提到的所有外掛程式，用您自己的帳戶完成處理，並把答案放到小工具上。</p>
+          <div class="requests" id="requests" role="group" aria-label="請求範例"></div>
+          <p class="fine">您可以選擇聊天多久帶來一次新資料，每次都會計入您的 ChatGPT 或 Claude 方案用量。使用 Gemini 和其他聊天時，需要複製和貼上。</p>
+        </div>
+        <div class="scene ask-scene" id="answer">
+          <div class="bar" aria-hidden="true">
+            <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+            <div class="strip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="start">
+      <h2>如何開始。</h2>
+      <ol class="steps">
+        <li><strong>取得 WidBar</strong>在 <a href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store</a> 免費取得。</li>
+        <li><strong>選擇小工具</strong>在 WidBar 中選擇，它會為您安裝。</li>
+        <li><strong>放到合適的位置</strong>按新增，或拖曳到想要的位置。</li>
+      </ol>
+    </section>
+
+    <section class="part" id="developers">
+      <div class="words">
+        <h2>如何製作&#8203;小工具。</h2>
+        <p>適合開發人員。小工具是用 C# 和 WinUI 3 撰寫的小型應用程式。您負責繪製，WidBar.SDK 負責工作列、開啟的視窗、設定和佈景主題。</p>
+      </div>
+      <div class="dev">
+        <ol class="dev-steps">
+          <li><strong>從範本開始</strong><span>兩個命令就能得到一個可以執行的時鐘小工具，再把它改成您自己的。</span><a href="https://github.com/andelby/widbar-widget-template">GitHub 上的範本</a></li>
+          <li><strong>使用 SDK 製作</strong><span>指南介紹了工作列、視窗、設定，以及面板和桌面上的磚。</span><a href="https://www.nuget.org/packages/WidBar.SDK">NuGet 上的 WidBar.SDK</a><a href="https://github.com/andelby/widbar-widget-template/wiki">指南</a></li>
+          <li><strong>發佈到 Microsoft Store</strong><span>以您自己的名義，作為您自己的應用程式。</span><a href="https://github.com/andelby/widbar-widget-template/wiki/Packaging-and-Publishing">如何發佈</a></li>
+          <li><strong>加入清單</strong><span>提交一個提取要求，即可把它新增到此頁面和 WidBar 的展示頁面。完全免費。</span><a href="https://github.com/andelby/widbar/blob/main/catalog.json">GitHub 上的清單</a></li>
+        </ol>
+        <div class="dev-code">
+          <figure>
+            <figcaption>新增小工具</figcaption>
+            <pre tabindex="0"><code><s># Once, in the template's folder</s>
+dotnet new install .
+
+dotnet new widbar-widget -n Contoso.Weather `
+    --PluginId com.contoso.weather `
+    --DisplayName "Contoso Weather"</code></pre>
+          </figure>
+          <figure>
+            <figcaption>您要寫的程式碼</figcaption>
+            <pre tabindex="0"><code><b>public sealed class</b> WeatherPlugin : WidgetPluginBase
+{
+    <b>public override string</b> Id =&gt; <i>"com.contoso.weather"</i>;
+    <b>public override string</b> Name =&gt; <i>"Weather"</i>;
+    <b>public override int</b> PreviewLogicalWidth =&gt; 180;
+
+    <s>// On the taskbar</s>
+    <b>public override</b> UIElement? CreatePreviewContent() =&gt;
+        <b>new</b> WeatherPreviewView();
+
+    <s>// The window that opens with a click</s>
+    <b>public override</b> UIElement? CreateFlyoutContent() =&gt;
+        <b>new</b> WeatherFlyoutView();
+}</code></pre>
+          </figure>
+          <p><a href="https://discord.gg/DfS27vaPjt">Discord</a> 上有開發人員頻道，可以尋求協助，也可以展示您的作品。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="new">
+      <div class="words">
+        <h2>新功能。</h2>
+        <p>許多變更來自大家在 <a href="https://github.com/andelby/widbar/issues">GitHub</a> 和 <a href="https://discord.gg/DfS27vaPjt">Discord</a> 上提出的要求。</p>
+      </div>
+      <ol class="versions" id="versions"></ol>
+      <button class="quiet" type="button" id="older" hidden>顯示更早的版本</button>
+    </section>
+
+    <section class="part" id="questions">
+      <h2>常見問題。</h2>
+      <div class="answers">
+        <details open><summary>需要付費嗎？</summary><p>不需要。WidBar 和此頁面上的小工具在 Microsoft Store 中都是免費的。</p></details>
+        <details><summary>可以在哪些電腦上執行？</summary><p>任何裝有 Windows 11 版本 22H2 或更新版本的電腦，支援 Intel、AMD 和 ARM 處理器。</p></details>
+        <details><summary>支援哪些語言？</summary><p>支援十五種語言，並會跟隨 Windows 的語言。</p></details>
+        <details><summary>我的資料會怎樣？</summary><p>WidBar 不會收集或出售您的個人資訊。詳情請參閱<a href="../privacy.html">隱私權頁面</a>（英文）。</p></details>
+        <details id="contact"><summary>有些功能不正常，或者我有個想法。</summary><p>請在 <a href="https://discord.gg/DfS27vaPjt">Discord</a> 或 <a href="https://github.com/andelby/widbar/issues">GitHub</a> 上告訴我們。</p></details>
+        <details><summary>身為開發人員，我可以製作小工具嗎？</summary><p>可以，有範本、套件和指南。步驟請參閱<a href="#developers">如何製作小工具</a>。</p></details>
+      </div>
+    </section>
+
+    <section class="last scene" aria-labelledby="last-title">
+      <img src="../assets/site/widbar-96.png" width="72" height="72" alt="">
+      <h2 id="last-title">把 WidBar 放到&#8203;您的工作列上。</h2>
+      <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">從 Microsoft Store 取得</a>
+      <p class="fine">免費，適用於 Windows 11。</p>
+      <div class="last-bar" aria-hidden="true"><img data-pic="strip-weather" alt=""><img data-pic="strip-media-bars" alt=""><img data-pic="strip-calendar" alt=""><img data-pic="strip-system" alt=""><img data-pic="strip-stocks" alt=""></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>WidBar 由 <a href="https://www.linkedin.com/in/andrea-delbello/">Andrea Del Bello</a> 製作，與 Microsoft 沒有關聯。此頁面上的小工具都是真實的，資料為範例。</p>
+    <p class="foot-links"><a href="../privacy.html">隱私權</a> <a href="https://www.youtube.com/@andelby">YouTube</a> <a href="https://github.com/andelby/widbar">GitHub</a> <a href="https://discord.gg/DfS27vaPjt">Discord</a></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-name">
+    <button type="button" class="round close" aria-label="關閉"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="detail-scene scene"></div>
+    <div class="detail-words">
+      <h2 id="detail-name"></h2>
+      <p class="by"></p>
+      <p class="what"></p>
+      <div class="detail-strip"></div>
+      <a class="button"></a>
+    </div>
+  </dialog>
+
+  <script src="../pictures.js?v=29" defer></script>
+  <script src="words.js?v=29" defer></script>
+  <script src="../app.js?v=29" defer></script>
+</body>
+</html>

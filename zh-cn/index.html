@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080a10">
+  <title>WidBar：Windows 11 任务栏上的实时小组件</title>
+  <meta name="description" content="WidBar 是一款免费应用，可在 Windows 11 的任务栏和桌面上放置实时小组件：天气、日历、音乐、电脑状态、股票、便签等。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://widbar.app/zh-cn/">
+  <meta property="og:title" content="WidBar：Windows 11 任务栏上的实时小组件">
+  <meta property="og:description" content="一款适用于 Windows 11 的免费应用。天气、音乐、下一个会议、股票和电脑状态就在任务栏上，单击即可打开。">
+  <meta property="og:image" content="https://widbar.app/assets/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="放着 WidBar 小组件的 Windows 11 任务栏，上方是打开的天气小组件">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://widbar.app/zh-cn/">
+  <link rel="alternate" hreflang="en" href="https://widbar.app/">
+  <link rel="alternate" hreflang="de" href="https://widbar.app/de/">
+  <link rel="alternate" hreflang="es" href="https://widbar.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://widbar.app/fr/">
+  <link rel="alternate" hreflang="it" href="https://widbar.app/it/">
+  <link rel="alternate" hreflang="nl" href="https://widbar.app/nl/">
+  <link rel="alternate" hreflang="pl" href="https://widbar.app/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://widbar.app/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://widbar.app/pt-pt/">
+  <link rel="alternate" hreflang="ru" href="https://widbar.app/ru/">
+  <link rel="alternate" hreflang="uk" href="https://widbar.app/uk/">
+  <link rel="alternate" hreflang="ja" href="https://widbar.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://widbar.app/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://widbar.app/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://widbar.app/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://widbar.app/">
+  <link rel="icon" href="../assets/site/widbar-96.png">
+  <script src="../theme.js?v=3"></script>
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip" href="#features">跳到正文</a>
+
+  <svg hidden>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.6" cy="8.6" r="5.1"/><path d="m12.4 12.4 4.1 4.1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M4.5 15.5l1.1-1.1M14.4 5.6l1.1-1.1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><path d="M15.9 12.6A6.6 6.6 0 0 1 7.6 4.2a6.6 6.6 0 1 0 8.3 8.4Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 20 20"><path d="M2.8 8.2a10.4 10.4 0 0 1 14.4 0M5.3 11a6.8 6.8 0 0 1 9.4 0M7.8 13.7a3.2 3.2 0 0 1 4.4 0"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 20 20"><path d="M3.5 8v4h2.8l3.6 3V5L6.3 8H3.5ZM12.6 7.6a3.4 3.4 0 0 1 0 4.8M14.8 5.6a6.2 6.2 0 0 1 0 8.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2.1 2 3.2 4.4 3.2 7.2s-1.1 5.2-3.2 7.2c-2.1-2-3.2-4.4-3.2-7.2S7.9 4.8 10 2.8Z"/></symbol>
+  </svg>
+
+  <header class="head">
+    <a class="brand" href="#top"><img src="../assets/site/widbar-96.png" width="30" height="30" alt="">WidBar</a>
+    <nav aria-label="主菜单">
+      <a href="#features">功能</a>
+      <a href="#desktop">桌面</a>
+      <a href="#widgets">小组件</a>
+      <a href="#ask">自己做一个</a>
+      <a href="#developers">开发者</a>
+      <a href="#new">新功能</a>
+    </nav>
+    <div class="head-end">
+      <button type="button" class="round" popovertarget="langs" aria-label="语言"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></button>
+      <nav class="langs" id="langs" popover aria-label="语言"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a><a href="../pl/" lang="pl" hreflang="pl">Polski</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../uk/" lang="uk" hreflang="uk">Українська</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../zh-cn/" lang="zh-CN" aria-current="page" hreflang="zh-CN">简体中文</a><a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
+      <button type="button" class="round" id="theme" aria-label="切换浅色和深色"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="button button-small" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">免费获取</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero scene" id="top" aria-labelledby="title">
+      <div class="hero-words">
+        <h1 id="title">Windows&nbsp;11 任务栏上的&#8203;实时小组件。</h1>
+        <p class="lead">天气、音乐、下一个会议和电脑状态，就放在任务栏的空白处。单击小组件，就会打开它的窗口。</p>
+        <div class="actions">
+          <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">从 Microsoft Store 获取</a>
+          <button class="quiet" type="button" id="send" hidden>把链接发到我的电脑</button>
+        </div>
+        <p class="fine">免费，适用于 Windows 11。Microsoft Store 评分 4.8（满分 5 分）。</p>
+      </div>
+      <div class="open-window" id="window"></div>
+      <div class="bar" id="bar">
+        <div class="bar-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i class="on"><img src="../assets/site/app-explorer.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" alt=""></i></div>
+        <div class="bar-widgets" id="bar-widgets" role="group" aria-label="放着 WidBar 小组件的任务栏。每个小组件都会打开自己的窗口。"></div>
+        <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+      </div>
+    </section>
+
+    <section class="said" aria-label="大家怎么说">
+      <p><strong>4.8 分（满分 5 分）</strong><span>Microsoft Store 上的 341 个评分</span></p>
+      <p><strong>"一款新应用填补了任务栏的空白处"</strong><span><a href="https://www.windowscentral.com/software-apps/this-free-app-puts-microsoft-to-shame-by-bringing-widgets-to-the-windows-11-taskbar">Windows Central</a></span></p>
+      <p><strong>免费</strong><span>应用本身和 WidBar 的所有小组件</span></p>
+    </section>
+
+    <section class="part" id="features">
+      <div class="words">
+        <h2>用好&#8203;你没在用的&#8203;地方。</h2>
+        <p>任务栏上，应用和时钟之间有一块空白。WidBar 会测量它，并把小组件放在里面。</p>
+      </div>
+      <div class="grid">
+        <article class="cell wide styles-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><img id="style-strip" data-pic="strip-media-bars" alt="任务栏上的 Media 小组件：封面、歌曲和随声音变化的图形"></div></div>
+          <h3>每个小组件都有自己的样子。</h3>
+          <p>选择它显示什么、有多宽、怎么绘制。单是 Media 小组件，就有八种绘制声音的方式。</p>
+          <div class="chips" id="styles" role="group" aria-label="Media 小组件绘制声音的方式"></div>
+        </article>
+        <article class="cell stack-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><div class="stack" id="stack" tabindex="0" role="group" aria-label="一个位置上的四个小组件。使用上下箭头键切换。"></div></div></div>
+          <h3>一个位置放多个。</h3>
+          <p>把它们叠在一起，就会轮流显示。也可以在上面滚动鼠标滚轮：在这里同样可以试试。</p>
+          <div class="chips"><button type="button" id="stack-next">下一个小组件</button></div>
+        </article>
+        <article class="cell full" id="board">
+          <div class="scene board-screen"><div class="glass"><img data-pic="board" alt="全屏面板上的真实小组件：本周天气、一场比赛、时钟、下一个会议、音乐、快捷工具、电脑状态、股票、鼠标电量、新闻、专注时间和剪贴板"></div></div>
+          <h3>全部放在一个页面。</h3>
+          <p>按 <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd></span>，面板就会铺满整个屏幕，小组件并排显示。再按一次就会消失。</p>
+        </article>
+        <article class="cell wide room-cell">
+          <div class="scene cell-scene"><div class="mini-bar" id="room"><div class="room-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i></div><div class="room-widgets"><img data-pic="strip-sports" alt=""><img data-pic="strip-weather" alt=""></div></div></div>
+          <h3>你的应用优先。</h3>
+          <p>打开更多应用，小组件就会让出位置。关闭应用，它们又会回来。</p>
+          <div class="chips"><button type="button" id="room-open">打开一个应用</button><button type="button" id="room-close">全部关闭</button></div>
+        </article>
+        <article class="cell theme-cell">
+          <div class="scene cell-scene"><div class="halves"><img class="half-light" src="../assets/site/tile-focus-light.webp" width="360" height="240" loading="lazy" alt=""><img class="half-dark" src="../assets/site/tile-focus-dark.webp" width="360" height="240" loading="lazy" alt="Pomodoro Focus 小组件，一半为浅色主题，一半为深色主题"></div></div>
+          <h3>浅色或深色，和 Windows 一致。</h3>
+          <p>小组件会跟随你使用的主题，切换主题时也一样。</p>
+          <div class="chips"><button type="button" id="theme-too">在此页面上试试</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="part" id="desktop">
+      <div class="desk scene" id="desk" data-look="acrylic">
+        <div class="desk-words">
+          <h2>桌面上&#8203;也可以。</h2>
+          <p>把小组件拖到喜欢的位置，调成想要的大小。在这里试试：把一个放到另一个上面，它们就会交换位置。</p>
+          <fieldset class="looks">
+            <legend>背景</legend>
+            <label><input type="radio" name="look" value="acrylic" checked><span>亚克力</span></label>
+            <label><input type="radio" name="look" value="transparent"><span>透明</span></label>
+            <label><input type="radio" name="look" value="solid"><span>纯色</span></label>
+          </fieldset>
+        </div>
+        <ul class="desk-icons" aria-hidden="true"><li><img src="../assets/site/app-bin.webp" width="48" height="48" loading="lazy" alt="">回收站</li><li><img src="../assets/site/app-pc.webp" width="48" height="48" loading="lazy" alt="">此电脑</li><li><img src="../assets/site/app-edge.webp" width="48" height="48" loading="lazy" alt="">Microsoft Edge</li><li><img src="../assets/site/app-folder.webp" width="48" height="48" loading="lazy" alt="">假期</li><li><img src="../assets/site/app-text.webp" width="48" height="48" loading="lazy" alt="">便签</li></ul>
+        <div class="tiles" id="tiles">
+          <span class="landing" hidden></span><span class="guide guide-x"></span><span class="guide guide-y"></span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+          <div class="bar-widgets"><img data-pic="strip-stocks" loading="lazy" alt=""><img data-pic="strip-calendar" loading="lazy" alt=""></div>
+          <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+        </div>
+      </div>
+      <ul class="notes">
+        <li><strong>窗口始终在前面。</strong>小组件放在桌面上，位于你正在使用的窗口下方。</li>
+        <li><strong>一个快捷键就能看到。</strong><span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></span> 会让它们暂时显示在窗口前面。</li>
+        <li><strong>每台显示器。</strong>每个屏幕都会记住自己的小组件，拔掉后也一样。</li>
+      </ul>
+    </section>
+
+    <section class="part" id="widgets">
+      <div class="words">
+        <h2>选择&#8203;你的小组件。</h2>
+        <p id="status" role="status">正在加载列表...</p>
+      </div>
+      <noscript><p>列表需要 JavaScript。所有小组件也都在 Microsoft Store 和 WidBar 中。</p></noscript>
+      <div class="find">
+        <div class="chips" id="kinds" role="group" aria-label="小组件类型"></div>
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">搜索小组件</span><input id="search" type="search" placeholder="搜索小组件" autocomplete="off"></label>
+      </div>
+      <ul class="cards" id="cards"></ul>
+      <p class="none" id="none" hidden>还没有这个名字的小组件。你可以<a href="#ask">提出请求</a>。</p>
+    </section>
+
+    <section class="part" id="ask">
+      <div class="ask">
+        <div class="ask-words">
+          <h2>想要什么小组件，&#8203;说出来。</h2>
+          <p>把 WidBar 插件添加到 ChatGPT 或 Claude，用自己的话说出想看的内容。小组件会出现在 WidBar 中，关闭聊天后也会保留。</p>
+          <h3>与其他插件结合使用。</h3>
+          <p>Hevy 知道你的训练，Todoist 知道你的任务，日历和邮件也有插件。只需一次请求，聊天就会读取你提到的所有插件，用你自己的账户完成处理，并把答案放到小组件上。</p>
+          <div class="requests" id="requests" role="group" aria-label="请求示例"></div>
+          <p class="fine">你可以选择聊天多久带来一次新数据，每次都会计入你的 ChatGPT 或 Claude 套餐用量。使用 Gemini 和其他聊天时，需要复制和粘贴。</p>
+        </div>
+        <div class="scene ask-scene" id="answer">
+          <div class="bar" aria-hidden="true">
+            <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+            <div class="strip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="start">
+      <h2>如何开始。</h2>
+      <ol class="steps">
+        <li><strong>获取 WidBar</strong>在 <a href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store</a> 免费获取。</li>
+        <li><strong>选择小组件</strong>在 WidBar 中选择，它会为你安装。</li>
+        <li><strong>放到合适的位置</strong>按添加，或拖到想要的位置。</li>
+      </ol>
+    </section>
+
+    <section class="part" id="developers">
+      <div class="words">
+        <h2>如何制作&#8203;小组件。</h2>
+        <p>面向开发者。小组件是用 C# 和 WinUI 3 编写的小应用。你负责绘制，WidBar.SDK 负责任务栏、打开的窗口、设置和主题。</p>
+      </div>
+      <div class="dev">
+        <ol class="dev-steps">
+          <li><strong>从模板开始</strong><span>两条命令就能得到一个可以运行的时钟小组件，再把它改成你自己的。</span><a href="https://github.com/andelby/widbar-widget-template">GitHub 上的模板</a></li>
+          <li><strong>使用 SDK 制作</strong><span>指南介绍了任务栏、窗口、设置，以及面板和桌面上的磁贴。</span><a href="https://www.nuget.org/packages/WidBar.SDK">NuGet 上的 WidBar.SDK</a><a href="https://github.com/andelby/widbar-widget-template/wiki">指南</a></li>
+          <li><strong>发布到 Microsoft Store</strong><span>以你自己的名义，作为你自己的应用。</span><a href="https://github.com/andelby/widbar-widget-template/wiki/Packaging-and-Publishing">如何发布</a></li>
+          <li><strong>加入列表</strong><span>提交一个拉取请求，即可把它添加到此页面和 WidBar 的展示页面。完全免费。</span><a href="https://github.com/andelby/widbar/blob/main/catalog.json">GitHub 上的列表</a></li>
+        </ol>
+        <div class="dev-code">
+          <figure>
+            <figcaption>新建小组件</figcaption>
+            <pre tabindex="0"><code><s># Once, in the template's folder</s>
+dotnet new install .
+
+dotnet new widbar-widget -n Contoso.Weather `
+    --PluginId com.contoso.weather `
+    --DisplayName "Contoso Weather"</code></pre>
+          </figure>
+          <figure>
+            <figcaption>你要写的代码</figcaption>
+            <pre tabindex="0"><code><b>public sealed class</b> WeatherPlugin : WidgetPluginBase
+{
+    <b>public override string</b> Id =&gt; <i>"com.contoso.weather"</i>;
+    <b>public override string</b> Name =&gt; <i>"Weather"</i>;
+    <b>public override int</b> PreviewLogicalWidth =&gt; 180;
+
+    <s>// On the taskbar</s>
+    <b>public override</b> UIElement? CreatePreviewContent() =&gt;
+        <b>new</b> WeatherPreviewView();
+
+    <s>// The window that opens with a click</s>
+    <b>public override</b> UIElement? CreateFlyoutContent() =&gt;
+        <b>new</b> WeatherFlyoutView();
+}</code></pre>
+          </figure>
+          <p><a href="https://discord.gg/DfS27vaPjt">Discord</a> 上有开发者频道，可以寻求帮助，也可以展示你的作品。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="new">
+      <div class="words">
+        <h2>新功能。</h2>
+        <p>许多改动来自大家在 <a href="https://github.com/andelby/widbar/issues">GitHub</a> 和 <a href="https://discord.gg/DfS27vaPjt">Discord</a> 上提出的请求。</p>
+      </div>
+      <ol class="versions" id="versions"></ol>
+      <button class="quiet" type="button" id="older" hidden>显示更早的版本</button>
+    </section>
+
+    <section class="part" id="questions">
+      <h2>常见问题。</h2>
+      <div class="answers">
+        <details open><summary>需要付费吗？</summary><p>不需要。WidBar 和此页面上的小组件在 Microsoft Store 中都是免费的。</p></details>
+        <details><summary>可以在哪些电脑上运行？</summary><p>任何装有 Windows 11 版本 22H2 或更高版本的电脑，支持 Intel、AMD 和 ARM 处理器。</p></details>
+        <details><summary>支持哪些语言？</summary><p>支持十五种语言，并会跟随 Windows 的语言。</p></details>
+        <details><summary>我的数据会怎样？</summary><p>WidBar 不会收集或出售你的个人信息。详情请参阅<a href="../privacy.html">隐私页面</a>（英文）。</p></details>
+        <details id="contact"><summary>有些功能不正常，或者我有个想法。</summary><p>请在 <a href="https://discord.gg/DfS27vaPjt">Discord</a> 或 <a href="https://github.com/andelby/widbar/issues">GitHub</a> 上告诉我们。</p></details>
+        <details><summary>作为开发者，我可以制作小组件吗？</summary><p>可以，有模板、软件包和指南。步骤请参阅<a href="#developers">如何制作小组件</a>。</p></details>
+      </div>
+    </section>
+
+    <section class="last scene" aria-labelledby="last-title">
+      <img src="../assets/site/widbar-96.png" width="72" height="72" alt="">
+      <h2 id="last-title">把 WidBar 放到&#8203;你的任务栏上。</h2>
+      <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">从 Microsoft Store 获取</a>
+      <p class="fine">免费，适用于 Windows 11。</p>
+      <div class="last-bar" aria-hidden="true"><img data-pic="strip-weather" alt=""><img data-pic="strip-media-bars" alt=""><img data-pic="strip-calendar" alt=""><img data-pic="strip-system" alt=""><img data-pic="strip-stocks" alt=""></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>WidBar 由 <a href="https://www.linkedin.com/in/andrea-delbello/">Andrea Del Bello</a> 制作，与 Microsoft 没有关联。此页面上的小组件都是真实的，数据为示例。</p>
+    <p class="foot-links"><a href="../privacy.html">隐私</a> <a href="https://www.youtube.com/@andelby">YouTube</a> <a href="https://github.com/andelby/widbar">GitHub</a> <a href="https://discord.gg/DfS27vaPjt">Discord</a></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-name">
+    <button type="button" class="round close" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="detail-scene scene"></div>
+    <div class="detail-words">
+      <h2 id="detail-name"></h2>
+      <p class="by"></p>
+      <p class="what"></p>
+      <div class="detail-strip"></div>
+      <a class="button"></a>
+    </div>
+  </dialog>
+
+  <script src="../pictures.js?v=29" defer></script>
+  <script src="words.js?v=29" defer></script>
+  <script src="../app.js?v=29" defer></script>
+</body>
+</html>

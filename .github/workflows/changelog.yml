@@ -1,0 +1,31 @@
+name: Changelog
+
+# A new WidBar release adds itself to the list on widbar.app.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: startsWith(github.event.release.tag_name, 'widbar-v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add the release
+        run: |
+          jq .release "$GITHUB_EVENT_PATH" > "$RUNNER_TEMP/release.json"
+          python3 .github/scripts/changelog.py release "$RUNNER_TEMP/release.json"
+      - name: Publish the list
+        env:
+          NAME: ${{ github.event.release.name }}
+        run: |
+          git diff --quiet changelog.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add $NAME to the changelog" changelog.json
+          git push

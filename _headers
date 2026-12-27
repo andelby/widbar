@@ -1,0 +1,23 @@
+# Read by Cloudflare Pages, which serves widbar.app. GitHub Pages leaves it out.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: DENY
+
+# The pages ask for these with a number that changes with them (?v=).
+/*.css
+  Cache-Control: public, max-age=604800
+/*.js
+  Cache-Control: public, max-age=604800
+
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+/catalog.json
+  Cache-Control: public, max-age=300, must-revalidate
+/changelog.json
+  Cache-Control: public, max-age=300, must-revalidate
+
+/privacy
+  Link: <https://widbar.app/privacy>; rel="canonical"

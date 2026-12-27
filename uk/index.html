@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080a10">
+  <title>WidBar: живі віджети на панелі завдань Windows 11</title>
+  <meta name="description" content="WidBar - безкоштовний застосунок, який додає живі віджети на панель завдань і робочий стіл Windows 11: погода, календар, музика, стан ПК, акції, нотатки та інше.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://widbar.app/uk/">
+  <meta property="og:title" content="WidBar: живі віджети на панелі завдань Windows 11">
+  <meta property="og:description" content="Безкоштовний застосунок для Windows 11. Погода, музика, наступна зустріч, акції та стан ПК завжди на панелі завдань і відкриваються одним клацанням.">
+  <meta property="og:image" content="https://widbar.app/assets/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Панель завдань Windows 11 із віджетами WidBar, над нею відкрито віджет погоди">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://widbar.app/uk/">
+  <link rel="alternate" hreflang="en" href="https://widbar.app/">
+  <link rel="alternate" hreflang="de" href="https://widbar.app/de/">
+  <link rel="alternate" hreflang="es" href="https://widbar.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://widbar.app/fr/">
+  <link rel="alternate" hreflang="it" href="https://widbar.app/it/">
+  <link rel="alternate" hreflang="nl" href="https://widbar.app/nl/">
+  <link rel="alternate" hreflang="pl" href="https://widbar.app/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://widbar.app/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://widbar.app/pt-pt/">
+  <link rel="alternate" hreflang="ru" href="https://widbar.app/ru/">
+  <link rel="alternate" hreflang="uk" href="https://widbar.app/uk/">
+  <link rel="alternate" hreflang="ja" href="https://widbar.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://widbar.app/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://widbar.app/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://widbar.app/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://widbar.app/">
+  <link rel="icon" href="../assets/site/widbar-96.png">
+  <script src="../theme.js?v=3"></script>
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip" href="#features">Перейти до вмісту</a>
+
+  <svg hidden>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.6" cy="8.6" r="5.1"/><path d="m12.4 12.4 4.1 4.1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M4.5 15.5l1.1-1.1M14.4 5.6l1.1-1.1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 20 20"><path d="M15.9 12.6A6.6 6.6 0 0 1 7.6 4.2a6.6 6.6 0 1 0 8.3 8.4Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+    <symbol id="i-up" viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 20 20"><path d="M2.8 8.2a10.4 10.4 0 0 1 14.4 0M5.3 11a6.8 6.8 0 0 1 9.4 0M7.8 13.7a3.2 3.2 0 0 1 4.4 0"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 20 20"><path d="M3.5 8v4h2.8l3.6 3V5L6.3 8H3.5ZM12.6 7.6a3.4 3.4 0 0 1 0 4.8M14.8 5.6a6.2 6.2 0 0 1 0 8.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M2.8 10h14.4M10 2.8c2.1 2 3.2 4.4 3.2 7.2s-1.1 5.2-3.2 7.2c-2.1-2-3.2-4.4-3.2-7.2S7.9 4.8 10 2.8Z"/></symbol>
+  </svg>
+
+  <header class="head">
+    <a class="brand" href="#top"><img src="../assets/site/widbar-96.png" width="30" height="30" alt="">WidBar</a>
+    <nav aria-label="Головне меню">
+      <a href="#features">Можливості</a>
+      <a href="#desktop">Робочий стіл</a>
+      <a href="#widgets">Віджети</a>
+      <a href="#ask">Власний віджет</a>
+      <a href="#developers">Розробникам</a>
+      <a href="#new">Що нового</a>
+    </nav>
+    <div class="head-end">
+      <button type="button" class="round" popovertarget="langs" aria-label="Мова"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></button>
+      <nav class="langs" id="langs" popover aria-label="Мова"><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a><a href="../pl/" lang="pl" hreflang="pl">Polski</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../uk/" lang="uk" aria-current="page" hreflang="uk">Українська</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
+      <button type="button" class="round" id="theme" aria-label="Перемкнути світлу й темну тему"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="button button-small" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Завантажити</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero scene" id="top" aria-labelledby="title">
+      <div class="hero-words">
+        <h1 id="title">Живі віджети на панелі завдань Windows&nbsp;11.</h1>
+        <p class="lead">Погода, музика, наступна зустріч і стан ПК на вільному місці панелі завдань. Натисніть на віджет, і відкриється його вікно.</p>
+        <div class="actions">
+          <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Завантажити з Microsoft Store</a>
+          <button class="quiet" type="button" id="send" hidden>Надіслати посилання на мій ПК</button>
+        </div>
+        <p class="fine">Безкоштовно, для Windows 11. Оцінка 4,8 з 5 у Microsoft Store.</p>
+      </div>
+      <div class="open-window" id="window"></div>
+      <div class="bar" id="bar">
+        <div class="bar-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i class="on"><img src="../assets/site/app-explorer.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" alt=""></i></div>
+        <div class="bar-widgets" id="bar-widgets" role="group" aria-label="Панель завдань із віджетами WidBar. Кожен відкриває своє вікно."></div>
+        <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+      </div>
+    </section>
+
+    <section class="said" aria-label="Що кажуть про WidBar">
+      <p><strong>4,8 з 5</strong><span>Оцінок у Microsoft Store: 341</span></p>
+      <p><strong>"Новий застосунок заповнює порожнє місце на панелі завдань"</strong><span><a href="https://www.windowscentral.com/software-apps/this-free-app-puts-microsoft-to-shame-by-bringing-widgets-to-the-windows-11-taskbar">Windows Central</a></span></p>
+      <p><strong>Безкоштовно</strong><span>сам застосунок і всі віджети WidBar</span></p>
+    </section>
+
+    <section class="part" id="features">
+      <div class="words">
+        <h2>Для місця, яким ви не користуєтеся.</h2>
+        <p>На панелі завдань є місце між застосунками та годинником. WidBar вимірює його й тримає віджети в цих межах.</p>
+      </div>
+      <div class="grid">
+        <article class="cell wide styles-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><img id="style-strip" data-pic="strip-media-bars" alt="Віджет Media на панелі завдань: обкладинка, пісня та рухомий графік звуку"></div></div>
+          <h3>Кожен віджет має свій вигляд.</h3>
+          <p>Виберіть, що він показує, якої він ширини та як намальований. Лише віджет Media малює звук вісьмома способами.</p>
+          <div class="chips" id="styles" role="group" aria-label="Як віджет Media малює звук"></div>
+        </article>
+        <article class="cell stack-cell">
+          <div class="scene cell-scene"><div class="mini-bar"><div class="stack" id="stack" tabindex="0" role="group" aria-label="Чотири віджети на одному місці. Використовуйте стрілки вгору та вниз."></div></div></div>
+          <h3>Кілька на одному місці.</h3>
+          <p>Складіть їх стосом, і вони змінюватимуть один одного. Або покрутіть над ними коліщатко миші: тут це теж працює.</p>
+          <div class="chips"><button type="button" id="stack-next">Наступний віджет</button></div>
+        </article>
+        <article class="cell full" id="board">
+          <div class="scene board-screen"><div class="glass"><img data-pic="board" alt="Панель віджетів на весь екран зі справжніми віджетами: погода на тиждень, матч, годинник, наступна зустріч, музика, швидкі інструменти, стан ПК, акції, заряд миші, новини, час зосередження та буфер обміну"></div></div>
+          <h3>Усі на одній сторінці.</h3>
+          <p>Натисніть <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd></span>, і панель віджетів займе весь екран, а віджети стануть поруч. Натисніть ще раз, і вона зникне.</p>
+        </article>
+        <article class="cell wide room-cell">
+          <div class="scene cell-scene"><div class="mini-bar" id="room"><div class="room-apps" aria-hidden="true"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i></div><div class="room-widgets"><img data-pic="strip-sports" alt=""><img data-pic="strip-weather" alt=""></div></div></div>
+          <h3>Спершу ваші застосунки.</h3>
+          <p>Відкрийте більше застосунків, і віджети поступляться місцем. Закрийте їх, і віджети повернуться.</p>
+          <div class="chips"><button type="button" id="room-open">Відкрити застосунок</button><button type="button" id="room-close">Закрити всі</button></div>
+        </article>
+        <article class="cell theme-cell">
+          <div class="scene cell-scene"><div class="halves"><img class="half-light" src="../assets/site/tile-focus-light.webp" width="360" height="240" loading="lazy" alt=""><img class="half-dark" src="../assets/site/tile-focus-dark.webp" width="360" height="240" loading="lazy" alt="Віджет Pomodoro Focus, наполовину у світлій і наполовину в темній темі"></div></div>
+          <h3>Світла чи темна, як у Windows.</h3>
+          <p>Віджети використовують вашу тему, навіть коли ви її змінюєте.</p>
+          <div class="chips"><button type="button" id="theme-too">Спробувати на цій сторінці</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="part" id="desktop">
+      <div class="desk scene" id="desk" data-look="acrylic">
+        <div class="desk-words">
+          <h2>І на робочому столі.</h2>
+          <p>Перетягніть віджети куди завгодно й зробіть їх будь-якого розміру. Спробуйте тут: опустіть один на інший, і вони поміняються місцями.</p>
+          <fieldset class="looks">
+            <legend>Тло</legend>
+            <label><input type="radio" name="look" value="acrylic" checked><span>Акрил</span></label>
+            <label><input type="radio" name="look" value="transparent"><span>Прозоре</span></label>
+            <label><input type="radio" name="look" value="solid"><span>Суцільне</span></label>
+          </fieldset>
+        </div>
+        <ul class="desk-icons" aria-hidden="true"><li><img src="../assets/site/app-bin.webp" width="48" height="48" loading="lazy" alt="">Кошик</li><li><img src="../assets/site/app-pc.webp" width="48" height="48" loading="lazy" alt="">Цей ПК</li><li><img src="../assets/site/app-edge.webp" width="48" height="48" loading="lazy" alt="">Microsoft Edge</li><li><img src="../assets/site/app-folder.webp" width="48" height="48" loading="lazy" alt="">Відпустка</li><li><img src="../assets/site/app-text.webp" width="48" height="48" loading="lazy" alt="">Нотатки</li></ul>
+        <div class="tiles" id="tiles">
+          <span class="landing" hidden></span><span class="guide guide-x"></span><span class="guide guide-y"></span>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-store.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+          <div class="bar-widgets"><img data-pic="strip-stocks" loading="lazy" alt=""><img data-pic="strip-calendar" loading="lazy" alt=""></div>
+          <div class="bar-end" aria-hidden="true"><svg class="icon"><use href="#i-net"/></svg><svg class="icon"><use href="#i-sound"/></svg><span class="clock"><span class="time"></span><span class="date"></span></span></div>
+        </div>
+      </div>
+      <ul class="notes">
+        <li><strong>Вікна залишаються зверху.</strong> Віджети лежать на робочому столі, під тим, чим ви зайняті.</li>
+        <li><strong>Одне сполучення, щоб їх побачити.</strong> <span class="keys"><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></span> на мить виводить їх поверх вікон.</li>
+        <li><strong>Кожен монітор.</strong> Кожен екран зберігає свої віджети, навіть після від'єднання.</li>
+      </ul>
+    </section>
+
+    <section class="part" id="widgets">
+      <div class="words">
+        <h2>Виберіть віджети.</h2>
+        <p id="status" role="status">Список завантажується...</p>
+      </div>
+      <noscript><p>Для списку потрібен JavaScript. Усі віджети є і в Microsoft Store, і в самому WidBar.</p></noscript>
+      <div class="find">
+        <div class="chips" id="kinds" role="group" aria-label="Тип віджета"></div>
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">Пошук віджета</span><input id="search" type="search" placeholder="Пошук віджета" autocomplete="off"></label>
+      </div>
+      <ul class="cards" id="cards"></ul>
+      <p class="none" id="none" hidden>Віджета з такою назвою ще немає. Ви можете <a href="#ask">попросити його</a>.</p>
+    </section>
+
+    <section class="part" id="ask">
+      <div class="ask">
+        <div class="ask-words">
+          <h2>Попросіть потрібний віджет.</h2>
+          <p>Додайте плагін WidBar до ChatGPT або Claude і скажіть своїми словами, що хочете бачити. Віджет з'явиться у WidBar і залишиться там, коли чат закрито.</p>
+          <h3>Поєднайте його з іншими плагінами.</h3>
+          <p>Hevy знає ваші тренування, Todoist - ваші завдання, а ще є плагіни для календаря та пошти. За одним запитом чат читає всі, які ви назвете, працює через ваш власний обліковий запис і виводить відповідь на віджет.</p>
+          <div class="requests" id="requests" role="group" aria-label="Приклади запитів"></div>
+          <p class="fine">Ви самі вирішуєте, як часто чат приносить нові дані, і кожен раз витрачає ваш тариф ChatGPT або Claude. З Gemini та іншими чатами потрібно копіювати й вставляти.</p>
+        </div>
+        <div class="scene ask-scene" id="answer">
+          <div class="bar" aria-hidden="true">
+            <div class="bar-apps"><i class="start"><b></b><b></b><b></b><b></b></i><i class="seek"><svg class="icon"><use href="#i-search"/></svg></i><i><img src="../assets/site/app-explorer.webp" width="24" height="24" loading="lazy" alt=""></i><i><img src="../assets/site/app-edge.webp" width="24" height="24" loading="lazy" alt=""></i></div>
+            <div class="strip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="start">
+      <h2>З чого почати.</h2>
+      <ol class="steps">
+        <li><strong>Завантажте WidBar</strong>У <a href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Microsoft Store</a> він безкоштовний.</li>
+        <li><strong>Виберіть віджети</strong>Вибирайте просто у WidBar, він сам їх установить.</li>
+        <li><strong>Розставте по місцях</strong>Натисніть Додати або перетягніть їх куди потрібно.</li>
+      </ol>
+    </section>
+
+    <section class="part" id="developers">
+      <div class="words">
+        <h2>Як зробити віджет.</h2>
+        <p>Для розробників. Віджет - це невеликий застосунок на C# і WinUI 3. Ви його малюєте, а WidBar.SDK бере на себе панель завдань, вікно, налаштування й теми.</p>
+      </div>
+      <div class="dev">
+        <ol class="dev-steps">
+          <li><strong>Почніть із шаблону</strong><span>Дві команди дають готовий віджет, годинник, який ви перетворите на свій.</span><a href="https://github.com/andelby/widbar-widget-template">Шаблон на GitHub</a></li>
+          <li><strong>Створіть його з SDK</strong><span>Посібник розповідає про панель завдань, вікно, налаштування та плитки для панелі віджетів і робочого столу.</span><a href="https://www.nuget.org/packages/WidBar.SDK">WidBar.SDK у NuGet</a><a href="https://github.com/andelby/widbar-widget-template/wiki">Посібник</a></li>
+          <li><strong>Опублікуйте його в Microsoft Store</strong><span>Під своїм іменем, як власний застосунок.</span><a href="https://github.com/andelby/widbar-widget-template/wiki/Packaging-and-Publishing">Як опублікувати</a></li>
+          <li><strong>Додайте його до списку</strong><span>Pull request додасть його на цю сторінку та до Вітрини WidBar. Це безкоштовно.</span><a href="https://github.com/andelby/widbar/blob/main/catalog.json">Список на GitHub</a></li>
+        </ol>
+        <div class="dev-code">
+          <figure>
+            <figcaption>Новий віджет</figcaption>
+            <pre tabindex="0"><code><s># Once, in the template's folder</s>
+dotnet new install .
+
+dotnet new widbar-widget -n Contoso.Weather `
+    --PluginId com.contoso.weather `
+    --DisplayName "Contoso Weather"</code></pre>
+          </figure>
+          <figure>
+            <figcaption>Що пишете ви</figcaption>
+            <pre tabindex="0"><code><b>public sealed class</b> WeatherPlugin : WidgetPluginBase
+{
+    <b>public override string</b> Id =&gt; <i>"com.contoso.weather"</i>;
+    <b>public override string</b> Name =&gt; <i>"Weather"</i>;
+    <b>public override int</b> PreviewLogicalWidth =&gt; 180;
+
+    <s>// On the taskbar</s>
+    <b>public override</b> UIElement? CreatePreviewContent() =&gt;
+        <b>new</b> WeatherPreviewView();
+
+    <s>// The window that opens with a click</s>
+    <b>public override</b> UIElement? CreateFlyoutContent() =&gt;
+        <b>new</b> WeatherFlyoutView();
+}</code></pre>
+          </figure>
+          <p>У <a href="https://discord.gg/DfS27vaPjt">Discord</a> є канал для розробників: там допоможуть, і там можна показати, що у вас вийшло.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="new">
+      <div class="words">
+        <h2>Що нового.</h2>
+        <p>Багато змін з'являється на прохання людей у <a href="https://github.com/andelby/widbar/issues">GitHub</a> та <a href="https://discord.gg/DfS27vaPjt">Discord</a>.</p>
+      </div>
+      <ol class="versions" id="versions"></ol>
+      <button class="quiet" type="button" id="older" hidden>Показати старіші версії</button>
+    </section>
+
+    <section class="part" id="questions">
+      <h2>Корисно знати.</h2>
+      <div class="answers">
+        <details open><summary>Скільки це коштує?</summary><p>Ніскільки. WidBar і віджети з цієї сторінки безкоштовні в Microsoft Store.</p></details>
+        <details><summary>На яких ПК він працює?</summary><p>На будь-якому ПК з Windows 11 версії 22H2 або новішої, з процесором Intel, AMD або ARM.</p></details>
+        <details><summary>Якими мовами він працює?</summary><p>П'ятнадцятьма, і він вибирає мову Windows.</p></details>
+        <details><summary>А мої дані?</summary><p>WidBar не збирає й не продає ваші особисті дані. Подробиці на <a href="../privacy.html">сторінці про конфіденційність</a>, англійською.</p></details>
+        <details id="contact"><summary>Щось не працює, або я маю ідею.</summary><p>Напишіть нам у <a href="https://discord.gg/DfS27vaPjt">Discord</a> або <a href="https://github.com/andelby/widbar/issues">GitHub</a>.</p></details>
+        <details><summary>Чи можу я як розробник зробити віджет?</summary><p>Так, є шаблон, пакет і посібник. Кроки описано в розділі <a href="#developers">Як зробити віджет</a>.</p></details>
+      </div>
+    </section>
+
+    <section class="last scene" aria-labelledby="last-title">
+      <img src="../assets/site/widbar-96.png" width="72" height="72" alt="">
+      <h2 id="last-title">Додайте WidBar на панель завдань.</h2>
+      <a class="button" href="https://apps.microsoft.com/detail/9PKLDNM83TP9">Завантажити з Microsoft Store</a>
+      <p class="fine">Безкоштовно, для Windows 11.</p>
+      <div class="last-bar" aria-hidden="true"><img data-pic="strip-weather" alt=""><img data-pic="strip-media-bars" alt=""><img data-pic="strip-calendar" alt=""><img data-pic="strip-system" alt=""><img data-pic="strip-stocks" alt=""></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Автор WidBar - <a href="https://www.linkedin.com/in/andrea-delbello/">Andrea Del Bello</a>. Застосунок не пов'язаний із Microsoft. Віджети на цій сторінці справжні, з прикладами даних.</p>
+    <p class="foot-links"><a href="../privacy.html">Конфіденційність</a> <a href="https://www.youtube.com/@andelby">YouTube</a> <a href="https://github.com/andelby/widbar">GitHub</a> <a href="https://discord.gg/DfS27vaPjt">Discord</a></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-name">
+    <button type="button" class="round close" aria-label="Закрити"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="detail-scene scene"></div>
+    <div class="detail-words">
+      <h2 id="detail-name"></h2>
+      <p class="by"></p>
+      <p class="what"></p>
+      <div class="detail-strip"></div>
+      <a class="button"></a>
+    </div>
+  </dialog>
+
+  <script src="../pictures.js?v=29" defer></script>
+  <script src="words.js?v=29" defer></script>
+  <script src="../app.js?v=29" defer></script>
+</body>
+</html>
