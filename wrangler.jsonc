@@ -1,0 +1,12 @@
+{
+  // How Cloudflare serves widbar.app: the files of this folder as they are, with nothing to build.
+  // Every push to main goes online; any other branch gets a trial address of its own.
+  "name": "widbar",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "previews": {}
+}

@@ -1,0 +1,6 @@
+# Files of the repository that are not part of the site.
+.*
+!.well-known
+README.md
+wrangler.jsonc
+node_modules
