@@ -269,5 +269,10 @@
  "search/calendar": "widget de calendário google agenda outlook número da semana reuniões",
  "search/multitool": "manter pc acordado áreas de trabalho virtuais brilho do monitor controle silenciar microfone organizar janelas modo energia",
  "search/sports-scores": "placar ao vivo resultados de futebol basquete tabela jogos hoje",
- "search/device-battery-control": "bateria bluetooth nível de monitor do mouse headset controle widget"
+ "search/device-battery-control": "bateria bluetooth nível de monitor do mouse headset controle widget",
+ "Smoother stacks": "Pilhas mais fluidas",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "Os widgets de uma pilha agora acompanham seus dedos no touchpad: um gesto, um widget. Eles também se movem com mais suavidade quando aparecem ou abrem espaço.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "Com o mouse sobre uma pilha, pequenos pontos à direita mostram qual widget está visível. Você pode desativá-los.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "Escolha a largura de uma pilha: como o widget mais largo, como o que está visível ou uma largura fixa.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "Os widgets usam menos memória quando você não está usando, e os da área de trabalho ficam atrás das janelas desde a inicialização."
 }

@@ -269,5 +269,10 @@
  "search/calendar": "widżet kalendarza kalendarz google outlook terminarz planer spotkania",
  "search/multitool": "blokada uśpienia pulpity wirtualne jasność monitora regulacja jasności wyciszenie mikrofonu przyciąganie okien oszczędzanie energii",
  "search/sports-scores": "wyniki na żywo piłka nożna piłki nożnej koszykówka tabela ligowa meczów",
- "search/device-battery-control": "bateria bluetooth poziom baterii monitor myszy słuchawek kontrolera"
+ "search/device-battery-control": "bateria bluetooth poziom baterii monitor myszy słuchawek kontrolera",
+ "Smoother stacks": "Płynniejsze stosy",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "Widżety w stosie przesuwają się teraz razem z palcami na płytce dotykowej: jeden gest, jeden widżet. Poruszają się też płynniej, gdy się pojawiają lub robią miejsce.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "Gdy mysz jest na stosie, małe kropki po prawej pokazują, który widżet jest widoczny. Możesz je wyłączyć.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "Wybierz szerokość stosu: jak najszerszy widżet, jak widżet właśnie wyświetlany albo stałą.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "Widżety zużywają mniej pamięci, gdy z nich nie korzystasz, a te na pulpicie także po uruchomieniu pozostają za oknami."
 }

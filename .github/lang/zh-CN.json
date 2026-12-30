@@ -269,5 +269,10 @@
  "search/calendar": "日历小组件 google日历 outlook日历 日历 日程 日程表 会议",
  "search/multitool": "防止休眠 虚拟桌面 显示器亮度 亮度调节 麦克风静音 窗口贴靠 电源模式",
  "search/sports-scores": "实时比分 足球比分 篮球比分 比分直播 体育比分 积分榜 赛果",
- "search/device-battery-control": "设备电量 蓝牙电量 鼠标电量 耳机电量 手柄电量 电量监控 电池小组件"
+ "search/device-battery-control": "设备电量 蓝牙电量 鼠标电量 耳机电量 手柄电量 电量监控 电池小组件",
+ "Smoother stacks": "更流畅的堆叠",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "堆叠中的小组件现在会跟随你在触摸板上的手指滑动：轻扫一次，切换一个。小组件出现或让出位置时，动画也更流畅。",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "鼠标移到堆叠上时，右侧的小圆点会指示当前显示的小组件。你也可以关闭圆点。",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "你可以选择堆叠的宽度：与最宽的小组件相同、随当前显示的小组件变化，或使用固定宽度。",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "不使用时，小组件占用的内存更少；桌面上的小组件从启动时起就位于窗口后面。"
 }

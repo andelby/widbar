@@ -269,5 +269,10 @@
  "search/calendar": "віджет календаря google календар outlook щоденник планувальник зустрічі",
  "search/multitool": "заборона сну віртуальні робочі столи яскравість монітора вимкнути мікрофон керування вікнами живлення",
  "search/sports-scores": "результати матчів футбол онлайн рахунок матчу турнірна таблиця баскетбол",
- "search/device-battery-control": "заряд батареї bluetooth миші навушники геймпада батарея індикатор"
+ "search/device-battery-control": "заряд батареї bluetooth миші навушники геймпада батарея індикатор",
+ "Smoother stacks": "Плавніші стеки",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "Віджети в стеку тепер рухаються за пальцями на сенсорній панелі: один жест, один віджет. Вони плавніше з'являються й поступаються місцем.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "Коли миша на стеку, маленькі крапки праворуч показують, який віджет зараз видно. Їх можна вимкнути.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "Виберіть ширину стека: як у найширшого віджета, як у показаного зараз або фіксовану.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "Віджети займають менше пам'яті, коли ви ними не користуєтеся, а ті, що на робочому столі, залишаються позаду вікон і під час запуску."
 }

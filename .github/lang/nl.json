@@ -269,5 +269,10 @@
  "search/calendar": "agenda widget google outlook kalender planner vergaderingen",
  "search/multitool": "pc wakker houden virtuele bureaubladen helderheid dimmer microfoon dempen vensterbeheer energiebeheer",
  "search/sports-scores": "live uitslagen livescore voetbal competitie sport",
- "search/device-battery-control": "bluetooth batterij batterijniveau muis headset controller batterijstatus"
+ "search/device-battery-control": "bluetooth batterij batterijniveau muis headset controller batterijstatus",
+ "Smoother stacks": "Vloeiendere stapels",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "Widgets in een stapel bewegen nu mee met je vingers op het touchpad: één veeg, één widget. Ook als ze verschijnen of plaatsmaken, bewegen ze vloeiender.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "Met de muis op een stapel laten kleine stippen rechts zien welke widget wordt getoond. Je kunt ze uitzetten.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "Kies hoe breed een stapel is: zoals de breedste widget, zoals de widget die wordt getoond, of een vaste breedte.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "Widgets gebruiken minder geheugen als je ze niet gebruikt, en die op het bureaublad blijven ook bij het opstarten achter je vensters."
 }

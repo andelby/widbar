@@ -269,5 +269,10 @@
  "search/calendar": "カレンダー ウィジェット google outlook スケジュール 予定表 会議",
  "search/multitool": "スリープ防止 仮想デスクトップ モニター 明るさ 調整 マイク ミュート ウィンドウ 管理 電源モード",
  "search/sports-scores": "ライブ スコア サッカー 速報 野球 バスケ 順位表 スポーツ",
- "search/device-battery-control": "バッテリー残量 bluetooth バッテリー マウス ヘッドセット イヤホン コントローラー ウィジェット"
+ "search/device-battery-control": "バッテリー残量 bluetooth バッテリー マウス ヘッドセット イヤホン コントローラー ウィジェット",
+ "Smoother stacks": "なめらかなスタック",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "スタックのウィジェットが、タッチパッドの指の動きに合わせて動くようになりました。1 回のスワイプで 1 つ切り替わります。表示されるときや場所を空けるときの動きも、よりなめらかです。",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "スタックにマウスを合わせると、右側の小さなドットで表示中のウィジェットがわかります。オフにもできます。",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "スタックの幅を選べます。最も幅の広いウィジェットに合わせる、表示中のウィジェットに合わせる、固定幅の 3 通りです。",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "使っていないときのウィジェットのメモリ使用量が減りました。デスクトップのウィジェットは、起動時からウィンドウの後ろに表示されます。"
 }

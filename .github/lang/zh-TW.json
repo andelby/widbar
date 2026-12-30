@@ -269,5 +269,10 @@
  "search/calendar": "行事曆小工具 google日曆 outlook行事曆 行事曆 行程 行程表 會議",
  "search/multitool": "防止睡眠 虛擬桌面 螢幕亮度 亮度調整 麥克風靜音 視窗管理 電源模式",
  "search/sports-scores": "即時比分 足球比分 籃球比分 比分直播 運動比分 積分榜 足球",
- "search/device-battery-control": "裝置電量 藍牙電量 滑鼠電量 耳機電量 控制器電量 電量監控 電池小工具"
+ "search/device-battery-control": "裝置電量 藍牙電量 滑鼠電量 耳機電量 控制器電量 電量監控 電池小工具",
+ "Smoother stacks": "更流暢的堆疊",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "堆疊中的小工具現在會跟著您在觸控板上的手指滑動：輕掃一次，切換一個。小工具出現或讓出位置時，動畫也更流暢。",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "滑鼠移到堆疊上時，右側的小圓點會指出目前顯示的小工具。您也可以關閉圓點。",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "您可以選擇堆疊的寬度：與最寬的小工具相同、隨目前顯示的小工具變化，或使用固定寬度。",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "不使用時，小工具佔用的記憶體更少；桌面上的小工具從啟動時起就位於視窗後面。"
 }

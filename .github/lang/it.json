@@ -269,5 +269,10 @@
  "search/calendar": "widget calendario google calendar outlook agenda desktop riunioni",
  "search/multitool": "tenere pc sveglio desktop virtuali luminosità monitor schermo mute microfono gestione finestre risparmio energia",
  "search/sports-scores": "risultati in diretta livescore calcio basket classifiche live",
- "search/device-battery-control": "batteria bluetooth livello monitor mouse cuffie controller widget"
+ "search/device-battery-control": "batteria bluetooth livello monitor mouse cuffie controller widget",
+ "Smoother stacks": "Stack più fluidi",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "I widget di uno stack ora scorrono con le dita sul touchpad: un gesto, un widget. Il movimento è più morbido anche quando compaiono o si spostano.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "Con il mouse sullo stack, i puntini a destra mostrano quale widget stai vedendo. Puoi spegnerli.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "Scegli tu quanto è largo uno stack: come il widget più largo, come quello mostrato, oppure fisso.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "I widget usano meno memoria quando non li tocchi, e quelli sul desktop restano dietro le finestre anche all'avvio."
 }

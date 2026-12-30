@@ -269,5 +269,10 @@
  "search/calendar": "kalender widget google outlook app kalenderwoche terminplaner",
  "search/multitool": "pc wach halten virtuelle desktops monitor helligkeit regeln mikrofon stummschalten fenster anordnen energiemodus",
  "search/sports-scores": "liveticker live ergebnisse fußball basketball sport app liga tabelle",
- "search/device-battery-control": "bluetooth akku akkustand monitor maus headset controller widget"
+ "search/device-battery-control": "bluetooth akku akkustand monitor maus headset controller widget",
+ "Smoother stacks": "Flüssigere Stacks",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "Widgets in einem Stack folgen jetzt deinen Fingern auf dem Touchpad: ein Wisch, ein Widget. Auch wenn sie erscheinen oder Platz machen, bewegen sie sich flüssiger.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "Wenn die Maus auf einem Stack ist, zeigen kleine Punkte rechts, welches Widget gerade zu sehen ist. Du kannst sie ausschalten.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "Bestimme, wie breit ein Stack ist: wie das breiteste Widget, wie das gerade angezeigte oder mit fester Breite.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "Widgets brauchen weniger Speicher, wenn du sie nicht benutzt, und die auf dem Desktop bleiben auch beim Start hinter deinen Fenstern."
 }

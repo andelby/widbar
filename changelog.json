@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.4.1.0",
+  "date": "2026-12-30",
+  "title": "Smoother stacks",
+  "text": "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.",
+  "more": [
+   "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.",
+   "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.",
+   "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start."
+  ]
+ },
+ {
   "version": "1.4.0.0",
   "date": "2026-12-26",
   "title": "Widgets on the desktop",

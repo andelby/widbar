@@ -269,5 +269,10 @@
  "search/calendar": "캘린더 위젯 구글 아웃룩 일정 관리 회의",
  "search/multitool": "절전 방지 가상 데스크톱 모니터 밝기 조절 마이크 음소거 화면 분할 전원 모드",
  "search/sports-scores": "실시간 스코어 축구 결과 스포츠 농구 순위표 라이브",
- "search/device-battery-control": "배터리 잔량 블루투스 마우스 헤드셋 이어폰 컨트롤러 위젯"
+ "search/device-battery-control": "배터리 잔량 블루투스 마우스 헤드셋 이어폰 컨트롤러 위젯",
+ "Smoother stacks": "더 부드러워진 스택",
+ "Widgets in a stack now slide with your fingers on the touchpad: one swipe, one widget. They also move more smoothly when they appear or make room.": "이제 스택의 위젯이 터치패드 위의 손가락을 따라 움직입니다. 한 번 밀면 위젯 하나가 넘어갑니다. 위젯이 나타나거나 자리를 내줄 때도 더 부드럽게 움직입니다.",
+ "With the mouse on a stack, small dots on the right show which widget is up. You can turn them off.": "스택에 마우스를 올리면 오른쪽의 작은 점이 현재 표시 중인 위젯을 알려 줍니다. 끌 수도 있습니다.",
+ "Choose how wide a stack is: as its widest widget, as the one showing, or a fixed width.": "스택의 너비를 고를 수 있습니다. 가장 넓은 위젯에 맞추거나, 현재 표시된 위젯에 맞추거나, 고정 너비로 설정하세요.",
+ "Widgets use less memory when you are not using them, and those on the desktop stay behind your windows from the start.": "위젯을 쓰지 않을 때 메모리를 덜 사용하고, 바탕 화면의 위젯은 시작할 때부터 창 뒤에 있습니다."
 }
